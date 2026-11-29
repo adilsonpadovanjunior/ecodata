@@ -1,12 +1,12 @@
 {
     "fonte": "Comex Stat/MDIC",
-    "inicio": "2026-11-28T17:54:51+00:00",
+    "inicio": "2026-11-29T18:27:31+00:00",
     "status": "erro",
     "escopo": "Brasil total e produtos NCM Brasil-mundo",
     "erros": [
         "HTTPError: 500 Server Error: Internal Server Error for url: https://api-comexstat.mdic.gov.br/general/dates/updated?language=pt"
     ],
     "avisos": [],
-    "fim": "2026-11-28T17:55:56+00:00",
-    "duracao_segundos": 65.18
+    "fim": "2026-11-29T18:28:37+00:00",
+    "duracao_segundos": 66.23
 }
