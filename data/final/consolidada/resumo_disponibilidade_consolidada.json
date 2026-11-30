@@ -10,12 +10,12 @@
     },
     {
         "variavel":"yahoo_bova11",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null,
-        "percentual_preenchido":0.0
+        "primeira_data":"2021-11-30T00:00:00.000",
+        "ultima_data":"2026-11-30T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":98.349998,
+        "valor_final":175.970001,
+        "percentual_preenchido":73.493976
     },
     {
         "variavel":"yahoo_smal11",
@@ -86,7 +86,7 @@
         "ultima_data":"2026-11-30T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1773.599976,
-        "valor_final":3653.199951,
+        "valor_final":3654.0,
         "percentual_preenchido":73.493976
     },
     {
@@ -95,7 +95,7 @@
         "ultima_data":"2026-11-30T00:00:00.000",
         "observacoes":61,
         "valor_inicial":66.18,
-        "valor_final":82.510002,
+        "valor_final":82.589996,
         "percentual_preenchido":73.493976
     },
     {
@@ -136,12 +136,12 @@
     },
     {
         "variavel":"yahoo_ret_bova11",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null,
-        "percentual_preenchido":0.0
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-11-30T00:00:00.000",
+        "observacoes":60,
+        "valor_inicial":2.491108,
+        "valor_final":6.390573,
+        "percentual_preenchido":72.289157
     },
     {
         "variavel":"yahoo_ret_smal11",
@@ -212,7 +212,7 @@
         "ultima_data":"2026-11-30T00:00:00.000",
         "observacoes":60,
         "valor_inicial":3.101037,
-        "valor_final":-6.301776,
+        "valor_final":-6.281256,
         "percentual_preenchido":72.289157
     },
     {
@@ -221,7 +221,7 @@
         "ultima_data":"2026-11-30T00:00:00.000",
         "observacoes":60,
         "valor_inicial":13.644604,
-        "valor_final":-20.754898,
+        "valor_final":-20.678069,
         "percentual_preenchido":72.289157
     },
     {
