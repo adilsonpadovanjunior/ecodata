@@ -1,290 +1,290 @@
 [
     {
         "variavel":"selic_meta",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":7.75,
+        "valor_inicial":9.25,
         "valor_final":13.75
     },
     {
         "variavel":"selic_over",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":0.029256,
+        "valor_inicial":0.033501,
         "valor_final":0.050788
     },
     {
         "variavel":"cdi",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":61,
-        "valor_inicial":0.029256,
+        "observacoes":60,
+        "valor_inicial":0.033501,
         "valor_final":0.050788
     },
     {
         "variavel":"ipca",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":0.95,
+        "observacoes":59,
+        "valor_inicial":0.73,
         "valor_final":0.14
     },
     {
         "variavel":"igp_m",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":61,
-        "valor_inicial":0.02,
+        "observacoes":60,
+        "valor_inicial":0.87,
         "valor_final":1.24
     },
     {
         "variavel":"inpc",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":0.84,
+        "observacoes":59,
+        "valor_inicial":0.73,
         "valor_final":0.22
     },
     {
         "variavel":"ibc_br_sa",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-09-30T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":99.01296,
+        "observacoes":58,
+        "valor_inicial":99.33404,
         "valor_final":109.77734
     },
     {
         "variavel":"ibc_br",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-09-30T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":97.80104,
+        "observacoes":58,
+        "valor_inicial":99.26969,
         "valor_final":109.42914
     },
     {
         "variavel":"cambio_venda_usd",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":5.6199,
-        "valor_final":5.5501
+        "valor_inicial":5.5805,
+        "valor_final":5.5686
     },
     {
         "variavel":"cambio_compra_usd",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":5.6193,
-        "valor_final":5.5495
+        "valor_inicial":5.5799,
+        "valor_final":5.568
     },
     {
         "variavel":"saldo_credito_total",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":4597507.0,
+        "observacoes":59,
+        "valor_inicial":4682852.0,
         "valor_final":7466155.0
     },
     {
         "variavel":"saldo_credito_pj",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":1933111.0,
+        "observacoes":59,
+        "valor_inicial":1974391.0,
         "valor_final":2747382.0
     },
     {
         "variavel":"saldo_credito_pf",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":2664395.0,
+        "observacoes":59,
+        "valor_inicial":2708461.0,
         "valor_final":4718773.0
     },
     {
         "variavel":"inadimplencia_total",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":2.36,
+        "observacoes":59,
+        "valor_inicial":2.35,
         "valor_final":5.1
     },
     {
         "variavel":"inadimplencia_pj",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":1.46,
+        "observacoes":59,
+        "valor_inicial":1.4,
         "valor_final":3.32
     },
     {
         "variavel":"inadimplencia_pf",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":3.01,
+        "observacoes":59,
+        "valor_inicial":3.05,
         "valor_final":6.13
     },
     {
         "variavel":"juros_credito_total",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":23.91,
+        "observacoes":59,
+        "valor_inicial":24.21,
         "valor_final":32.93
     },
     {
         "variavel":"reservas_internacionais",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":367772.0,
+        "observacoes":59,
+        "valor_inicial":362204.0,
         "valor_final":365019.0
     },
     {
         "variavel":"var_pct_ibc_br_sa",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-09-30T00:00:00.000",
-        "observacoes":58,
-        "valor_inicial":0.324281,
+        "observacoes":57,
+        "valor_inicial":-1.917973,
         "valor_final":-0.246881
     },
     {
         "variavel":"var_pct_ibc_br",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-09-30T00:00:00.000",
-        "observacoes":58,
-        "valor_inicial":1.501671,
+        "observacoes":57,
+        "valor_inicial":-7.639814,
         "valor_final":-1.766943
     },
     {
         "variavel":"var_pct_cambio_venda_usd",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
-        "valor_inicial":-0.70108,
-        "valor_final":2.377702
+        "valor_inicial":-3.99785,
+        "valor_final":0.333327
     },
     {
         "variavel":"var_pct_cambio_compra_usd",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
-        "valor_inicial":-0.701155,
-        "valor_final":2.377966
+        "valor_inicial":-3.99828,
+        "valor_final":0.333363
     },
     {
         "variavel":"var_pct_saldo_credito_total",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":1.856332,
+        "observacoes":58,
+        "valor_inicial":-0.015397,
         "valor_final":0.382591
     },
     {
         "variavel":"var_pct_saldo_credito_pj",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":2.135418,
+        "observacoes":58,
+        "valor_inicial":-1.385541,
         "valor_final":-0.08975
     },
     {
         "variavel":"var_pct_saldo_credito_pf",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":1.653884,
+        "observacoes":58,
+        "valor_inicial":0.9834,
         "valor_final":0.659663
     },
     {
         "variavel":"var_pct_reservas_internacionais",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":-1.513981,
+        "observacoes":58,
+        "valor_inicial":-1.050789,
         "valor_final":0.605808
     },
     {
         "variavel":"ipca_acum_12m",
-        "primeira_data":"2022-10-31T00:00:00.000",
+        "primeira_data":"2022-11-30T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":49,
-        "valor_inicial":6.470016,
+        "observacoes":48,
+        "valor_inicial":5.900488,
         "valor_final":4.628361
     },
     {
         "variavel":"igp_m_acum_12m",
-        "primeira_data":"2022-10-31T00:00:00.000",
+        "primeira_data":"2022-11-30T00:00:00.000",
         "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":50,
-        "valor_inicial":6.517038,
+        "observacoes":49,
+        "valor_inicial":5.899363,
         "valor_final":6.264629
     },
     {
         "variavel":"inpc_acum_12m",
-        "primeira_data":"2022-10-31T00:00:00.000",
+        "primeira_data":"2022-11-30T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":49,
-        "valor_inicial":6.460076,
+        "observacoes":48,
+        "valor_inicial":5.974439,
         "valor_final":4.491732
     },
     {
         "variavel":"dif_selic_meta",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
-        "valor_inicial":1.5,
+        "valor_inicial":0.0,
         "valor_final":0.0
     },
     {
         "variavel":"dif_selic_over",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
-        "valor_inicial":0.00406,
+        "valor_inicial":0.001248,
         "valor_final":0.0
     },
     {
         "variavel":"dif_cdi",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":0.00406,
+        "observacoes":59,
+        "valor_inicial":0.001248,
         "valor_final":0.0
     },
     {
         "variavel":"dif_inadimplencia_total",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":-0.01,
+        "observacoes":58,
+        "valor_inicial":0.16,
         "valor_final":0.11
     },
     {
         "variavel":"dif_inadimplencia_pj",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":-0.06,
+        "observacoes":58,
+        "valor_inicial":0.06,
         "valor_final":0.02
     },
     {
         "variavel":"dif_inadimplencia_pf",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":0.04,
+        "observacoes":58,
+        "valor_inicial":0.21,
         "valor_final":0.14
     },
     {
         "variavel":"dif_juros_credito_total",
-        "primeira_data":"2021-12-31T00:00:00.000",
+        "primeira_data":"2022-01-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":0.3,
+        "observacoes":58,
+        "valor_inicial":1.02,
         "valor_final":0.55
     }
 ]

@@ -1,114 +1,114 @@
 [
     {
         "variavel":"ibovespa",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":101915.0,
-        "valor_final":178348.234375
+        "valor_inicial":104822.0,
+        "valor_final":174631.0
     },
     {
         "variavel":"bova11",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":61,
-        "valor_inicial":98.349998,
+        "observacoes":60,
+        "valor_inicial":100.800003,
         "valor_final":175.970001
     },
     {
         "variavel":"smal11",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":61,
-        "valor_inicial":108.800003,
+        "observacoes":60,
+        "valor_inicial":113.300003,
         "valor_final":111.139999
     },
     {
         "variavel":"ivvb11",
-        "primeira_data":"2021-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":61,
-        "valor_inicial":280.549988,
+        "observacoes":60,
+        "valor_inicial":293.559998,
         "valor_final":460.850006
     },
     {
         "variavel":"dolar_real",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":5.6007,
-        "valor_final":5.5685
+        "valor_inicial":5.5702,
+        "valor_final":5.5768
     },
     {
         "variavel":"euro_real",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":6.3223,
-        "valor_final":6.06
+        "valor_inicial":6.3049,
+        "valor_final":6.0784
     },
     {
         "variavel":"sp500",
         "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":60,
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
         "valor_inicial":4766.180176,
-        "valor_final":7344.72998
+        "valor_final":7404.200195
     },
     {
         "variavel":"nasdaq",
         "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":60,
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
         "valor_inicial":15644.969727,
-        "valor_final":24479.207031
+        "valor_final":24800.050781
     },
     {
         "variavel":"dow_jones",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":36338.300781,
-        "valor_final":50823.730469
+        "primeira_data":null,
+        "ultima_data":null,
+        "observacoes":0,
+        "valor_inicial":null,
+        "valor_final":null
     },
     {
         "variavel":"ouro",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":1773.599976,
-        "valor_final":3654.0
+        "valor_inicial":1828.599976,
+        "valor_final":3634.699951
     },
     {
         "variavel":"petroleo_wti",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":66.18,
-        "valor_final":82.589996
+        "valor_inicial":75.209999,
+        "valor_final":87.209999
     },
     {
         "variavel":"petroleo_brent",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":70.57,
-        "valor_final":88.029999
+        "valor_inicial":77.779999,
+        "valor_final":92.879997
     },
     {
         "variavel":"soja",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":1217.25,
-        "valor_final":1259.5
+        "valor_inicial":1328.75,
+        "valor_final":1283.5
     },
     {
         "variavel":"milho",
-        "primeira_data":"2021-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
-        "valor_inicial":567.0,
-        "valor_final":456.25
+        "valor_inicial":593.25,
+        "valor_final":465.25
     }
 ]

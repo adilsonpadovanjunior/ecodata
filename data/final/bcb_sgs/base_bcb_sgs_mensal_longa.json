@@ -1,18 +1,5 @@
 [
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":10813,
-        "nome":"cambio_compra_usd",
-        "grupo":"cambio",
-        "unidade":"R$\/US$",
-        "valor":5.6193,
-        "descricao":"Taxa de câmbio livre - dólar americano - compra.",
-        "frequencia_original":"diaria",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"ultimo"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":10813,
@@ -793,14 +780,14 @@
         "agregacao_mensal":"ultimo"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
+        "data":"2026-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":1,
-        "nome":"cambio_venda_usd",
+        "codigo_sgs":10813,
+        "nome":"cambio_compra_usd",
         "grupo":"cambio",
         "unidade":"R$\/US$",
-        "valor":5.6199,
-        "descricao":"Taxa de câmbio livre - dólar americano - venda.",
+        "valor":5.568,
+        "descricao":"Taxa de câmbio livre - dólar americano - compra.",
         "frequencia_original":"diaria",
         "frequencia_final":"mensal",
         "agregacao_mensal":"ultimo"
@@ -1586,17 +1573,17 @@
         "agregacao_mensal":"ultimo"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
+        "data":"2026-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":12,
-        "nome":"cdi",
-        "grupo":"politica_monetaria",
-        "unidade":"% a.d.",
-        "valor":0.029256,
-        "descricao":"Taxa CDI.",
+        "codigo_sgs":1,
+        "nome":"cambio_venda_usd",
+        "grupo":"cambio",
+        "unidade":"R$\/US$",
+        "valor":5.5686,
+        "descricao":"Taxa de câmbio livre - dólar americano - venda.",
         "frequencia_original":"diaria",
         "frequencia_final":"mensal",
-        "agregacao_mensal":"media"
+        "agregacao_mensal":"ultimo"
     },
     {
         "data":"2021-12-31T00:00:00.000",
@@ -1605,7 +1592,7 @@
         "nome":"cdi",
         "grupo":"politica_monetaria",
         "unidade":"% a.d.",
-        "valor":0.033316,
+        "valor":0.033501,
         "descricao":"Taxa CDI.",
         "frequencia_original":"diaria",
         "frequencia_final":"mensal",
@@ -2379,19 +2366,6 @@
         "agregacao_mensal":"media"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":24363,
-        "nome":"ibc_br",
-        "grupo":"atividade",
-        "unidade":"indice",
-        "valor":97.80104,
-        "descricao":"Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":24363,
@@ -3146,19 +3120,6 @@
         "agregacao_mensal":"valor"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":24364,
-        "nome":"ibc_br_sa",
-        "grupo":"atividade",
-        "unidade":"indice",
-        "valor":99.01296,
-        "descricao":"Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":24364,
@@ -3908,19 +3869,6 @@
         "unidade":"indice",
         "valor":109.77734,
         "descricao":"Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":189,
-        "nome":"igp_m",
-        "grupo":"inflacao",
-        "unidade":"% a.m.",
-        "valor":0.02,
-        "descricao":"Índice Geral de Preços - Mercado - IGP-M.",
         "frequencia_original":"mensal",
         "frequencia_final":"mensal",
         "agregacao_mensal":"valor"
@@ -4706,19 +4654,6 @@
         "agregacao_mensal":"valor"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":21084,
-        "nome":"inadimplencia_pf",
-        "grupo":"credito",
-        "unidade":"% a.m.",
-        "valor":3.01,
-        "descricao":"Taxa de inadimplência da carteira de crédito - pessoas físicas.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":21084,
@@ -5481,19 +5416,6 @@
         "unidade":"% a.m.",
         "valor":6.13,
         "descricao":"Taxa de inadimplência da carteira de crédito - pessoas físicas.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":21083,
-        "nome":"inadimplencia_pj",
-        "grupo":"credito",
-        "unidade":"% a.m.",
-        "valor":1.46,
-        "descricao":"Taxa de inadimplência da carteira de crédito - pessoas jurídicas.",
         "frequencia_original":"mensal",
         "frequencia_final":"mensal",
         "agregacao_mensal":"valor"
@@ -6266,19 +6188,6 @@
         "agregacao_mensal":"valor"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":21082,
-        "nome":"inadimplencia_total",
-        "grupo":"credito",
-        "unidade":"% a.m.",
-        "valor":2.36,
-        "descricao":"Taxa de inadimplência da carteira de crédito - total.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":21082,
@@ -7041,19 +6950,6 @@
         "unidade":"% a.m.",
         "valor":5.1,
         "descricao":"Taxa de inadimplência da carteira de crédito - total.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":188,
-        "nome":"inpc",
-        "grupo":"inflacao",
-        "unidade":"% a.m.",
-        "valor":0.84,
-        "descricao":"Índice Nacional de Preços ao Consumidor - INPC.",
         "frequencia_original":"mensal",
         "frequencia_final":"mensal",
         "agregacao_mensal":"valor"
@@ -7826,19 +7722,6 @@
         "agregacao_mensal":"valor"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":433,
-        "nome":"ipca",
-        "grupo":"inflacao",
-        "unidade":"% a.m.",
-        "valor":0.95,
-        "descricao":"Índice Nacional de Preços ao Consumidor Amplo - IPCA.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":433,
@@ -8601,19 +8484,6 @@
         "unidade":"% a.m.",
         "valor":0.14,
         "descricao":"Índice Nacional de Preços ao Consumidor Amplo - IPCA.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":20714,
-        "nome":"juros_credito_total",
-        "grupo":"credito",
-        "unidade":"% a.a.",
-        "valor":23.91,
-        "descricao":"Taxa média de juros das operações de crédito - total.",
         "frequencia_original":"mensal",
         "frequencia_final":"mensal",
         "agregacao_mensal":"valor"
@@ -9386,19 +9256,6 @@
         "agregacao_mensal":"valor"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":3546,
-        "nome":"reservas_internacionais",
-        "grupo":"setor_externo",
-        "unidade":"US$ milhões",
-        "valor":367772.0,
-        "descricao":"Reservas internacionais.",
-        "frequencia_original":"diaria",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"ultimo"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":3546,
@@ -10166,19 +10023,6 @@
         "agregacao_mensal":"ultimo"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":20541,
-        "nome":"saldo_credito_pf",
-        "grupo":"credito",
-        "unidade":"R$ milhões",
-        "valor":2664395.0,
-        "descricao":"Saldo da carteira de crédito - pessoas físicas.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":20541,
@@ -10941,19 +10785,6 @@
         "unidade":"R$ milhões",
         "valor":4718773.0,
         "descricao":"Saldo da carteira de crédito - pessoas físicas.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":20540,
-        "nome":"saldo_credito_pj",
-        "grupo":"credito",
-        "unidade":"R$ milhões",
-        "valor":1933111.0,
-        "descricao":"Saldo da carteira de crédito - pessoas jurídicas.",
         "frequencia_original":"mensal",
         "frequencia_final":"mensal",
         "agregacao_mensal":"valor"
@@ -11726,19 +11557,6 @@
         "agregacao_mensal":"valor"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":20539,
-        "nome":"saldo_credito_total",
-        "grupo":"credito",
-        "unidade":"R$ milhões",
-        "valor":4597507.0,
-        "descricao":"Saldo da carteira de crédito - total.",
-        "frequencia_original":"mensal",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"valor"
-    },
-    {
         "data":"2021-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":20539,
@@ -12504,19 +12322,6 @@
         "frequencia_original":"mensal",
         "frequencia_final":"mensal",
         "agregacao_mensal":"valor"
-    },
-    {
-        "data":"2021-11-30T00:00:00.000",
-        "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":432,
-        "nome":"selic_meta",
-        "grupo":"politica_monetaria",
-        "unidade":"% a.a.",
-        "valor":7.75,
-        "descricao":"Taxa Selic meta definida pelo Copom.",
-        "frequencia_original":"diaria",
-        "frequencia_final":"mensal",
-        "agregacao_mensal":"ultimo"
     },
     {
         "data":"2021-12-31T00:00:00.000",
@@ -13299,17 +13104,17 @@
         "agregacao_mensal":"ultimo"
     },
     {
-        "data":"2021-11-30T00:00:00.000",
+        "data":"2026-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
-        "codigo_sgs":11,
-        "nome":"selic_over",
+        "codigo_sgs":432,
+        "nome":"selic_meta",
         "grupo":"politica_monetaria",
-        "unidade":"% a.d.",
-        "valor":0.029256,
-        "descricao":"Taxa Selic over.",
+        "unidade":"% a.a.",
+        "valor":13.75,
+        "descricao":"Taxa Selic meta definida pelo Copom.",
         "frequencia_original":"diaria",
         "frequencia_final":"mensal",
-        "agregacao_mensal":"media"
+        "agregacao_mensal":"ultimo"
     },
     {
         "data":"2021-12-31T00:00:00.000",
@@ -13318,7 +13123,7 @@
         "nome":"selic_over",
         "grupo":"politica_monetaria",
         "unidade":"% a.d.",
-        "valor":0.033316,
+        "valor":0.033501,
         "descricao":"Taxa Selic over.",
         "frequencia_original":"diaria",
         "frequencia_final":"mensal",
@@ -14080,6 +13885,19 @@
     },
     {
         "data":"2026-11-30T00:00:00.000",
+        "fonte":"Banco Central do Brasil - SGS\/BCData",
+        "codigo_sgs":11,
+        "nome":"selic_over",
+        "grupo":"politica_monetaria",
+        "unidade":"% a.d.",
+        "valor":0.050788,
+        "descricao":"Taxa Selic over.",
+        "frequencia_original":"diaria",
+        "frequencia_final":"mensal",
+        "agregacao_mensal":"media"
+    },
+    {
+        "data":"2026-12-31T00:00:00.000",
         "fonte":"Banco Central do Brasil - SGS\/BCData",
         "codigo_sgs":11,
         "nome":"selic_over",
