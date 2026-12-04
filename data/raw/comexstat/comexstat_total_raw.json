@@ -1,11 +1,11 @@
 {
     "fonte": "Comex Stat/MDIC",
-    "coletado_em": "2026-12-03T12:22:11+00:00",
+    "coletado_em": "2026-12-04T18:38:45+00:00",
     "ultima_atualizacao": {
-        "data_atualizacao_fonte": "2026-11-06",
+        "data_atualizacao_fonte": "2026-12-04",
         "ano_ultimo_periodo": 2026,
-        "mes_ultimo_periodo": 10,
-        "ultimo_periodo": "2026-10"
+        "mes_ultimo_periodo": 11,
+        "ultimo_periodo": "2026-11"
     },
     "exportacao": {
         "fluxo": "export",
@@ -491,14 +491,14 @@
             {
                 "periodo": {
                     "from": "2026-01",
-                    "to": "2026-10"
+                    "to": "2026-11"
                 },
                 "payload": {
                     "flow": "export",
                     "monthDetail": true,
                     "period": {
                         "from": "2026-01",
-                        "to": "2026-10"
+                        "to": "2026-11"
                     },
                     "filters": [],
                     "details": [],
@@ -507,67 +507,73 @@
                         "metricKG"
                     ]
                 },
-                "quantidade_registros": 10,
+                "quantidade_registros": 11,
                 "dados": [
                     {
                         "year": "2026",
                         "monthNumber": "10",
-                        "metricFOB": "37807241261",
-                        "metricKG": "82892104048"
+                        "metricFOB": "37696326673",
+                        "metricKG": "82366430713"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "06",
-                        "metricFOB": "35484532688",
-                        "metricKG": "82859866659"
+                        "metricFOB": "35479775388",
+                        "metricKG": "82859672733"
+                    },
+                    {
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "metricFOB": "35035848145",
+                        "metricKG": "74765360579"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "04",
-                        "metricFOB": "34283963371",
-                        "metricKG": "75021119117"
+                        "metricFOB": "34283617354",
+                        "metricKG": "75020970507"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "09",
-                        "metricFOB": "33962602370",
-                        "metricKG": "75041111306"
+                        "metricFOB": "33900102681",
+                        "metricKG": "75041316281"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "07",
-                        "metricFOB": "33572033449",
-                        "metricKG": "77797030280"
+                        "metricFOB": "33563823856",
+                        "metricKG": "77796932394"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "08",
-                        "metricFOB": "32622954523",
-                        "metricKG": "76598685947"
+                        "metricFOB": "32639067500",
+                        "metricKG": "76597356980"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "03",
-                        "metricFOB": "31781679666",
-                        "metricKG": "69137274040"
+                        "metricFOB": "31781641765",
+                        "metricKG": "69137239086"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "05",
-                        "metricFOB": "31519853110",
-                        "metricKG": "63558439052"
+                        "metricFOB": "31519878872",
+                        "metricKG": "63557685939"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "02",
-                        "metricFOB": "26272519322",
-                        "metricKG": "61246424299"
+                        "metricFOB": "26269984908",
+                        "metricKG": "61246275929"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "01",
-                        "metricFOB": "24576654047",
-                        "metricKG": "59760564638"
+                        "metricFOB": "24576529127",
+                        "metricKG": "59760690512"
                     }
                 ]
             }
@@ -1279,14 +1285,14 @@
             {
                 "periodo": {
                     "from": "2026-01",
-                    "to": "2026-10"
+                    "to": "2026-11"
                 },
                 "payload": {
                     "flow": "import",
                     "monthDetail": true,
                     "period": {
                         "from": "2026-01",
-                        "to": "2026-10"
+                        "to": "2026-11"
                     },
                     "filters": [],
                     "details": [],
@@ -1298,97 +1304,106 @@
                         "metricCIF"
                     ]
                 },
-                "quantidade_registros": 10,
+                "quantidade_registros": 11,
                 "dados": [
                     {
                         "year": "2026",
                         "monthNumber": "10",
-                        "metricFOB": "28489685220",
-                        "metricFreight": "1825557315",
-                        "metricInsurance": "22098291",
-                        "metricCIF": "30337340826",
-                        "metricKG": "16310359799"
+                        "metricFOB": "28560987046",
+                        "metricFreight": "1826101532",
+                        "metricInsurance": "22027759",
+                        "metricCIF": "30409116337",
+                        "metricKG": "16326272034"
+                    },
+                    {
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "metricFOB": "27372113542",
+                        "metricFreight": "1805283549",
+                        "metricInsurance": "22810998",
+                        "metricCIF": "29200208089",
+                        "metricKG": "14616691633"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "07",
-                        "metricFOB": "27189615488",
-                        "metricFreight": "1471027941",
-                        "metricInsurance": "26304163",
-                        "metricCIF": "28686947592",
-                        "metricKG": "16655869902"
+                        "metricFOB": "27172572020",
+                        "metricFreight": "1470265930",
+                        "metricInsurance": "26261794",
+                        "metricCIF": "28669099744",
+                        "metricKG": "16654826309"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "09",
-                        "metricFOB": "26692483811",
-                        "metricFreight": "1610964380",
-                        "metricInsurance": "26883536",
-                        "metricCIF": "28330331727",
-                        "metricKG": "14663680755"
+                        "metricFOB": "26711212436",
+                        "metricFreight": "1610860311",
+                        "metricInsurance": "26875970",
+                        "metricCIF": "28348948717",
+                        "metricKG": "14703262044"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "06",
-                        "metricFOB": "26504257103",
-                        "metricFreight": "1322821379",
-                        "metricInsurance": "23818657",
-                        "metricCIF": "27850897139",
-                        "metricKG": "14023259045"
+                        "metricFOB": "26504404810",
+                        "metricFreight": "1322805057",
+                        "metricInsurance": "23818020",
+                        "metricCIF": "27851027887",
+                        "metricKG": "14022320660"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "08",
-                        "metricFOB": "25824637765",
-                        "metricFreight": "1545914846",
-                        "metricInsurance": "19250299",
-                        "metricCIF": "27389802910",
-                        "metricKG": "14024970278"
+                        "metricFOB": "25808298763",
+                        "metricFreight": "1545023485",
+                        "metricInsurance": "19230450",
+                        "metricCIF": "27372552698",
+                        "metricKG": "14005121379"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "03",
-                        "metricFOB": "25318984389",
-                        "metricFreight": "1094920653",
-                        "metricInsurance": "30603299",
-                        "metricCIF": "26444508341",
-                        "metricKG": "15883719346"
+                        "metricFOB": "25318989717",
+                        "metricFreight": "1094904851",
+                        "metricInsurance": "30601854",
+                        "metricCIF": "26444496422",
+                        "metricKG": "15883571757"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "05",
-                        "metricFOB": "24117088323",
-                        "metricFreight": "1222308154",
-                        "metricInsurance": "30725824",
-                        "metricCIF": "25370122301",
-                        "metricKG": "14124179089"
+                        "metricFOB": "24117123244",
+                        "metricFreight": "1222308601",
+                        "metricInsurance": "30725650",
+                        "metricCIF": "25370157495",
+                        "metricKG": "14123922109"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "04",
-                        "metricFOB": "23653279264",
-                        "metricFreight": "1093383887",
-                        "metricInsurance": "26781462",
-                        "metricCIF": "24773444613",
-                        "metricKG": "14068506114"
+                        "metricFOB": "23653347781",
+                        "metricFreight": "1093380112",
+                        "metricInsurance": "26779975",
+                        "metricCIF": "24773507868",
+                        "metricKG": "14068507628"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "02",
-                        "metricFOB": "22237718618",
-                        "metricFreight": "887918088",
-                        "metricInsurance": "21745853",
-                        "metricCIF": "23147382559",
-                        "metricKG": "13059880932"
+                        "metricFOB": "22238622742",
+                        "metricFreight": "887912567",
+                        "metricInsurance": "21745752",
+                        "metricCIF": "23148281061",
+                        "metricKG": "13059889857"
                     },
                     {
                         "year": "2026",
                         "monthNumber": "01",
-                        "metricFOB": "20816314603",
-                        "metricFreight": "946779083",
-                        "metricInsurance": "19471803",
-                        "metricCIF": "21782565489",
-                        "metricKG": "14315301138"
+                        "metricFOB": "20816484913",
+                        "metricFreight": "946754300",
+                        "metricInsurance": "19471773",
+                        "metricCIF": "21782710986",
+                        "metricKG": "14315293139"
                     }
                 ]
             }

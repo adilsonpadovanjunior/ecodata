@@ -1,11 +1,11 @@
 {
     "fonte": "Comex Stat/MDIC",
-    "coletado_em": "2026-12-03T12:22:20+00:00",
+    "coletado_em": "2026-12-04T18:39:01+00:00",
     "ultima_atualizacao": {
-        "data_atualizacao_fonte": "2026-11-06",
+        "data_atualizacao_fonte": "2026-12-04",
         "ano_ultimo_periodo": 2026,
-        "mes_ultimo_periodo": 10,
-        "ultimo_periodo": "2026-10"
+        "mes_ultimo_periodo": 11,
+        "ultimo_periodo": "2026-11"
     },
     "escopo_geografico": "Brasil-mundo",
     "codigos_ncm": [
@@ -5868,14 +5868,14 @@
             {
                 "periodo": {
                     "from": "2026-01",
-                    "to": "2026-10"
+                    "to": "2026-11"
                 },
                 "payload": {
                     "flow": "export",
                     "monthDetail": true,
                     "period": {
                         "from": "2026-01",
-                        "to": "2026-10"
+                        "to": "2026-11"
                     },
                     "filters": [
                         {
@@ -5902,15 +5902,23 @@
                         "metricKG"
                     ]
                 },
-                "quantidade_registros": 100,
+                "quantidade_registros": 110,
                 "dados": [
                     {
                         "coNcm": "27090010",
                         "year": "2026",
                         "monthNumber": "10",
                         "ncm": "Óleos brutos de petróleo",
-                        "metricFOB": "8538614829",
-                        "metricKG": "14489695396"
+                        "metricFOB": "8708055742",
+                        "metricKG": "14463710153"
+                    },
+                    {
+                        "coNcm": "27090010",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Óleos brutos de petróleo",
+                        "metricFOB": "7884325505",
+                        "metricKG": "11350058202"
                     },
                     {
                         "coNcm": "12019000",
@@ -5925,15 +5933,15 @@
                         "year": "2026",
                         "monthNumber": "09",
                         "ncm": "Óleos brutos de petróleo",
-                        "metricFOB": "6517629512",
-                        "metricKG": "11707406796"
+                        "metricFOB": "6552003478",
+                        "metricKG": "11735029375"
                     },
                     {
                         "coNcm": "12019000",
                         "year": "2026",
                         "monthNumber": "05",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "6289797046",
+                        "metricFOB": "6289797047",
                         "metricKG": "14825071267"
                     },
                     {
@@ -5949,7 +5957,7 @@
                         "year": "2026",
                         "monthNumber": "03",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "5896140048",
+                        "metricFOB": "5896140049",
                         "metricKG": "14518012800"
                     },
                     {
@@ -5957,7 +5965,7 @@
                         "year": "2026",
                         "monthNumber": "07",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "5867148082",
+                        "metricFOB": "5867321749",
                         "metricKG": "13405907808"
                     },
                     {
@@ -6005,7 +6013,7 @@
                         "year": "2026",
                         "monthNumber": "08",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "4414965757",
+                        "metricFOB": "4414965756",
                         "metricKG": "9810807500"
                     },
                     {
@@ -6037,7 +6045,7 @@
                         "year": "2026",
                         "monthNumber": "09",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "3470232873",
+                        "metricFOB": "3473076872",
                         "metricKG": "7358383643"
                     },
                     {
@@ -6045,15 +6053,15 @@
                         "year": "2026",
                         "monthNumber": "10",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "3135831461",
-                        "metricKG": "6343956723"
+                        "metricFOB": "3145650627",
+                        "metricKG": "6343829477"
                     },
                     {
                         "coNcm": "12019000",
                         "year": "2026",
                         "monthNumber": "02",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "2897179101",
+                        "metricFOB": "2897237401",
                         "metricKG": "7101012525"
                     },
                     {
@@ -6061,7 +6069,7 @@
                         "year": "2026",
                         "monthNumber": "06",
                         "ncm": "Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
-                        "metricFOB": "2523707273",
+                        "metricFOB": "2518220750",
                         "metricKG": "39666979151"
                     },
                     {
@@ -6069,7 +6077,7 @@
                         "year": "2026",
                         "monthNumber": "04",
                         "ncm": "Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
-                        "metricFOB": "2111992483",
+                        "metricFOB": "2111992484",
                         "metricKG": "31609434000"
                     },
                     {
@@ -6077,7 +6085,7 @@
                         "year": "2026",
                         "monthNumber": "07",
                         "ncm": "Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
-                        "metricFOB": "2111497932",
+                        "metricFOB": "2104745225",
                         "metricKG": "34974584205"
                     },
                     {
@@ -6085,8 +6093,16 @@
                         "year": "2026",
                         "monthNumber": "08",
                         "ncm": "Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
-                        "metricFOB": "2038409517",
+                        "metricFOB": "2033765982",
                         "metricKG": "34351503645"
+                    },
+                    {
+                        "coNcm": "12019000",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Soja, mesmo triturada, exceto para semeadura",
+                        "metricFOB": "1898209636",
+                        "metricKG": "3867029869"
                     },
                     {
                         "coNcm": "26011100",
@@ -6125,7 +6141,7 @@
                         "year": "2026",
                         "monthNumber": "09",
                         "ncm": "Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
-                        "metricFOB": "1769531112",
+                        "metricFOB": "1766599636",
                         "metricKG": "31553577348"
                     },
                     {
@@ -6135,6 +6151,14 @@
                         "ncm": "Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
                         "metricFOB": "1651595186",
                         "metricKG": "25568797966"
+                    },
+                    {
+                        "coNcm": "10059010",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Milho em grão, exceto para semeadura",
+                        "metricFOB": "1607600281",
+                        "metricKG": "6908797205"
                     },
                     {
                         "coNcm": "02023000",
@@ -6149,16 +6173,40 @@
                         "year": "2026",
                         "monthNumber": "10",
                         "ncm": "Café não torrado, não descafeinado, em grão",
-                        "metricFOB": "1596842661",
+                        "metricFOB": "1596864979",
                         "metricKG": "286942467"
+                    },
+                    {
+                        "coNcm": "26011100",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
+                        "metricFOB": "1559511274",
+                        "metricKG": "31394579112"
                     },
                     {
                         "coNcm": "02023000",
                         "year": "2026",
                         "monthNumber": "05",
                         "ncm": "Carnes desossadas de bovino, congeladas",
-                        "metricFOB": "1524891494",
-                        "metricKG": "237104347"
+                        "metricFOB": "1524743255",
+                        "metricKG": "237076773"
+                    },
+                    {
+                        "coNcm": "02023000",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Carnes desossadas de bovino, congeladas",
+                        "metricFOB": "1521914998",
+                        "metricKG": "225036485"
+                    },
+                    {
+                        "coNcm": "09011110",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Café não torrado, não descafeinado, em grão",
+                        "metricFOB": "1398515670",
+                        "metricKG": "244197515"
                     },
                     {
                         "coNcm": "02023000",
@@ -6173,15 +6221,15 @@
                         "year": "2026",
                         "monthNumber": "10",
                         "ncm": "Milho em grão, exceto para semeadura",
-                        "metricFOB": "1307099053",
-                        "metricKG": "5684116827"
+                        "metricFOB": "1303140295",
+                        "metricKG": "5681895298"
                     },
                     {
                         "coNcm": "09011110",
                         "year": "2026",
                         "monthNumber": "09",
                         "ncm": "Café não torrado, não descafeinado, em grão",
-                        "metricFOB": "1292856033",
+                        "metricFOB": "1292797576",
                         "metricKG": "235659346"
                     },
                     {
@@ -6197,7 +6245,7 @@
                         "year": "2026",
                         "monthNumber": "09",
                         "ncm": "Milho em grão, exceto para semeadura",
-                        "metricFOB": "1175920740",
+                        "metricFOB": "1164530154",
                         "metricKG": "5207728794"
                     },
                     {
@@ -6229,7 +6277,7 @@
                         "year": "2026",
                         "monthNumber": "08",
                         "ncm": "Café não torrado, não descafeinado, em grão",
-                        "metricFOB": "1094488015",
+                        "metricFOB": "1094533247",
                         "metricKG": "206264157"
                     },
                     {
@@ -6245,24 +6293,32 @@
                         "year": "2026",
                         "monthNumber": "10",
                         "ncm": "Carnes desossadas de bovino, congeladas",
-                        "metricFOB": "1038338316",
-                        "metricKG": "165380396"
+                        "metricFOB": "1038182632",
+                        "metricKG": "165357395"
+                    },
+                    {
+                        "coNcm": "23040090",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Bagaços e outros resíduos sólidos, da extração do óleo de soja",
+                        "metricFOB": "1026010475",
+                        "metricKG": "2423734675"
                     },
                     {
                         "coNcm": "27101922",
                         "year": "2026",
                         "monthNumber": "10",
                         "ncm": "Fuel oil",
-                        "metricFOB": "1029849822",
-                        "metricKG": "1510571265"
+                        "metricFOB": "1020979692",
+                        "metricKG": "1499398205"
                     },
                     {
                         "coNcm": "09011110",
                         "year": "2026",
                         "monthNumber": "02",
                         "ncm": "Café não torrado, não descafeinado, em grão",
-                        "metricFOB": "1020635732",
-                        "metricKG": "141967940"
+                        "metricFOB": "1020323420",
+                        "metricKG": "141925040"
                     },
                     {
                         "coNcm": "09011110",
@@ -6273,6 +6329,14 @@
                         "metricKG": "141224032"
                     },
                     {
+                        "coNcm": "17011400",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Outros açúcares de cana",
+                        "metricFOB": "1005244664",
+                        "metricKG": "2629606182"
+                    },
+                    {
                         "coNcm": "09011110",
                         "year": "2026",
                         "monthNumber": "03",
@@ -6281,44 +6345,52 @@
                         "metricKG": "151260426"
                     },
                     {
-                        "coNcm": "17011400",
+                        "coNcm": "27101922",
                         "year": "2026",
-                        "monthNumber": "10",
-                        "ncm": "Outros açúcares de cana",
-                        "metricFOB": "990237409",
-                        "metricKG": "2764867089"
+                        "monthNumber": "11",
+                        "ncm": "Fuel oil",
+                        "metricFOB": "996205076",
+                        "metricKG": "1429165753"
                     },
                     {
                         "coNcm": "10059010",
                         "year": "2026",
                         "monthNumber": "08",
                         "ncm": "Milho em grão, exceto para semeadura",
-                        "metricFOB": "989858974",
+                        "metricFOB": "985982630",
                         "metricKG": "4648770261"
+                    },
+                    {
+                        "coNcm": "17011400",
+                        "year": "2026",
+                        "monthNumber": "10",
+                        "ncm": "Outros açúcares de cana",
+                        "metricFOB": "983137187",
+                        "metricKG": "2764867090"
                     },
                     {
                         "coNcm": "02023000",
                         "year": "2026",
                         "monthNumber": "08",
                         "ncm": "Carnes desossadas de bovino, congeladas",
-                        "metricFOB": "967117008",
-                        "metricKG": "162272961"
-                    },
-                    {
-                        "coNcm": "02023000",
-                        "year": "2026",
-                        "monthNumber": "09",
-                        "ncm": "Carnes desossadas de bovino, congeladas",
-                        "metricFOB": "950617947",
-                        "metricKG": "156443201"
+                        "metricFOB": "966967813",
+                        "metricKG": "162245455"
                     },
                     {
                         "coNcm": "17011400",
                         "year": "2026",
                         "monthNumber": "06",
                         "ncm": "Outros açúcares de cana",
-                        "metricFOB": "950609340",
+                        "metricFOB": "950811259",
                         "metricKG": "2770311509"
+                    },
+                    {
+                        "coNcm": "02023000",
+                        "year": "2026",
+                        "monthNumber": "09",
+                        "ncm": "Carnes desossadas de bovino, congeladas",
+                        "metricFOB": "950627766",
+                        "metricKG": "156443201"
                     },
                     {
                         "coNcm": "27101922",
@@ -6333,7 +6405,7 @@
                         "year": "2026",
                         "monthNumber": "03",
                         "ncm": "Fuel oil",
-                        "metricFOB": "936406804",
+                        "metricFOB": "936412936",
                         "metricKG": "1673531500"
                     },
                     {
@@ -6369,6 +6441,14 @@
                         "metricKG": "1733908493"
                     },
                     {
+                        "coNcm": "47032900",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Pastas químicas de madeira, à soda ou ao sulfato, exceto pastas para dissolução, semibranqueadas ou branqueadas, de não coníferas",
+                        "metricFOB": "902533496",
+                        "metricKG": "1791592986"
+                    },
+                    {
                         "coNcm": "27101922",
                         "year": "2026",
                         "monthNumber": "06",
@@ -6381,24 +6461,24 @@
                         "year": "2026",
                         "monthNumber": "09",
                         "ncm": "Pastas químicas de madeira, à soda ou ao sulfato, exceto pastas para dissolução, semibranqueadas ou branqueadas, de não coníferas",
-                        "metricFOB": "892280162",
-                        "metricKG": "1801287673"
-                    },
-                    {
-                        "coNcm": "17011400",
-                        "year": "2026",
-                        "monthNumber": "07",
-                        "ncm": "Outros açúcares de cana",
-                        "metricFOB": "848568950",
-                        "metricKG": "2529930057"
+                        "metricFOB": "892309476",
+                        "metricKG": "1801339673"
                     },
                     {
                         "coNcm": "27101922",
                         "year": "2026",
                         "monthNumber": "08",
                         "ncm": "Fuel oil",
-                        "metricFOB": "826952558",
+                        "metricFOB": "853542040",
                         "metricKG": "1347212911"
+                    },
+                    {
+                        "coNcm": "17011400",
+                        "year": "2026",
+                        "monthNumber": "07",
+                        "ncm": "Outros açúcares de cana",
+                        "metricFOB": "848627463",
+                        "metricKG": "2529930057"
                     },
                     {
                         "coNcm": "12019000",
@@ -6421,7 +6501,7 @@
                         "year": "2026",
                         "monthNumber": "07",
                         "ncm": "Café não torrado, não descafeinado, em grão",
-                        "metricFOB": "814022100",
+                        "metricFOB": "814067598",
                         "metricKG": "152934524"
                     },
                     {
@@ -6445,16 +6525,16 @@
                         "year": "2026",
                         "monthNumber": "09",
                         "ncm": "Outros açúcares de cana",
-                        "metricFOB": "794687101",
-                        "metricKG": "2302738132"
+                        "metricFOB": "791860170",
+                        "metricKG": "2302279795"
                     },
                     {
                         "coNcm": "17011400",
                         "year": "2026",
                         "monthNumber": "08",
                         "ncm": "Outros açúcares de cana",
-                        "metricFOB": "752545710",
-                        "metricKG": "2220715368"
+                        "metricFOB": "752252871",
+                        "metricKG": "2219496945"
                     },
                     {
                         "coNcm": "47032900",
@@ -6463,14 +6543,6 @@
                         "ncm": "Pastas químicas de madeira, à soda ou ao sulfato, exceto pastas para dissolução, semibranqueadas ou branqueadas, de não coníferas",
                         "metricFOB": "748163251",
                         "metricKG": "1412673002"
-                    },
-                    {
-                        "coNcm": "23040090",
-                        "year": "2026",
-                        "monthNumber": "10",
-                        "ncm": "Bagaços e outros resíduos sólidos, da extração do óleo de soja",
-                        "metricFOB": "736332086",
-                        "metricKG": "1844079811"
                     },
                     {
                         "coNcm": "23040090",
@@ -6503,6 +6575,14 @@
                         "ncm": "Bagaços e outros resíduos sólidos, da extração do óleo de soja",
                         "metricFOB": "707759549",
                         "metricKG": "1980293916"
+                    },
+                    {
+                        "coNcm": "23040090",
+                        "year": "2026",
+                        "monthNumber": "10",
+                        "ncm": "Bagaços e outros resíduos sólidos, da extração do óleo de soja",
+                        "metricFOB": "704157385",
+                        "metricKG": "1791934304"
                     },
                     {
                         "coNcm": "47032900",
@@ -6563,14 +6643,6 @@
                     {
                         "coNcm": "27101922",
                         "year": "2026",
-                        "monthNumber": "09",
-                        "ncm": "Fuel oil",
-                        "metricFOB": "631702497",
-                        "metricKG": "917771552"
-                    },
-                    {
-                        "coNcm": "27101922",
-                        "year": "2026",
                         "monthNumber": "05",
                         "ncm": "Fuel oil",
                         "metricFOB": "626892212",
@@ -6585,11 +6657,19 @@
                         "metricKG": "1693480220"
                     },
                     {
+                        "coNcm": "27101922",
+                        "year": "2026",
+                        "monthNumber": "09",
+                        "ncm": "Fuel oil",
+                        "metricFOB": "621465581",
+                        "metricKG": "890732607"
+                    },
+                    {
                         "coNcm": "17011400",
                         "year": "2026",
                         "monthNumber": "05",
                         "ncm": "Outros açúcares de cana",
-                        "metricFOB": "617999273",
+                        "metricFOB": "618173603",
                         "metricKG": "1802612863"
                     },
                     {
@@ -6613,7 +6693,7 @@
                         "year": "2026",
                         "monthNumber": "03",
                         "ncm": "Outros açúcares de cana",
-                        "metricFOB": "563827021",
+                        "metricFOB": "563941916",
                         "metricKG": "1602978518"
                     },
                     {
@@ -6653,7 +6733,7 @@
                         "year": "2026",
                         "monthNumber": "07",
                         "ncm": "Milho em grão, exceto para semeadura",
-                        "metricFOB": "406526271",
+                        "metricFOB": "406526270",
                         "metricKG": "1941216352"
                     },
                     {
@@ -6669,8 +6749,8 @@
                         "year": "2026",
                         "monthNumber": "02",
                         "ncm": "Milho em grão, exceto para semeadura",
-                        "metricFOB": "329104188",
-                        "metricKG": "1512529636"
+                        "metricFOB": "329088091",
+                        "metricKG": "1512454405"
                     },
                     {
                         "coNcm": "10059010",
@@ -11068,14 +11148,14 @@
             {
                 "periodo": {
                     "from": "2026-01",
-                    "to": "2026-10"
+                    "to": "2026-11"
                 },
                 "payload": {
                     "flow": "import",
                     "monthDetail": true,
                     "period": {
                         "from": "2026-01",
-                        "to": "2026-10"
+                        "to": "2026-11"
                     },
                     "filters": [
                         {
@@ -11102,15 +11182,15 @@
                         "metricKG"
                     ]
                 },
-                "quantidade_registros": 84,
+                "quantidade_registros": 92,
                 "dados": [
                     {
                         "coNcm": "27090010",
                         "year": "2026",
                         "monthNumber": "10",
                         "ncm": "Óleos brutos de petróleo",
-                        "metricFOB": "971706042",
-                        "metricKG": "1114159107"
+                        "metricFOB": "977390662",
+                        "metricKG": "1113709236"
                     },
                     {
                         "coNcm": "27090010",
@@ -11135,6 +11215,14 @@
                         "ncm": "Óleos brutos de petróleo",
                         "metricFOB": "724835429",
                         "metricKG": "1223000998"
+                    },
+                    {
+                        "coNcm": "27090010",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Óleos brutos de petróleo",
+                        "metricFOB": "679517685",
+                        "metricKG": "908934738"
                     },
                     {
                         "coNcm": "27090010",
@@ -11201,6 +11289,14 @@
                         "metricKG": "158260880"
                     },
                     {
+                        "coNcm": "10059010",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Milho em grão, exceto para semeadura",
+                        "metricFOB": "53394499",
+                        "metricKG": "314874115"
+                    },
+                    {
                         "coNcm": "12019000",
                         "year": "2026",
                         "monthNumber": "09",
@@ -11213,16 +11309,24 @@
                         "year": "2026",
                         "monthNumber": "10",
                         "ncm": "Milho em grão, exceto para semeadura",
-                        "metricFOB": "45017273",
-                        "metricKG": "265166300"
+                        "metricFOB": "44960259",
+                        "metricKG": "264856770"
                     },
                     {
                         "coNcm": "12019000",
                         "year": "2026",
                         "monthNumber": "08",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "44621019",
-                        "metricKG": "109088024"
+                        "metricFOB": "44521070",
+                        "metricKG": "108881944"
+                    },
+                    {
+                        "coNcm": "12019000",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Soja, mesmo triturada, exceto para semeadura",
+                        "metricFOB": "42327905",
+                        "metricKG": "93652014"
                     },
                     {
                         "coNcm": "10059010",
@@ -11261,8 +11365,8 @@
                         "year": "2026",
                         "monthNumber": "07",
                         "ncm": "Milho em grão, exceto para semeadura",
-                        "metricFOB": "28967689",
-                        "metricKG": "175696340"
+                        "metricFOB": "28965849",
+                        "metricKG": "175685190"
                     },
                     {
                         "coNcm": "12019000",
@@ -11285,8 +11389,8 @@
                         "year": "2026",
                         "monthNumber": "06",
                         "ncm": "Soja, mesmo triturada, exceto para semeadura",
-                        "metricFOB": "23173174",
-                        "metricKG": "62832000"
+                        "metricFOB": "23173160",
+                        "metricKG": "62831960"
                     },
                     {
                         "coNcm": "12019000",
@@ -11327,6 +11431,22 @@
                         "ncm": "Milho em grão, exceto para semeadura",
                         "metricFOB": "15449207",
                         "metricKG": "89731429"
+                    },
+                    {
+                        "coNcm": "02023000",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Carnes desossadas de bovino, congeladas",
+                        "metricFOB": "13810180",
+                        "metricKG": "1156238"
+                    },
+                    {
+                        "coNcm": "26011100",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
+                        "metricFOB": "11912361",
+                        "metricKG": "160243214"
                     },
                     {
                         "coNcm": "10059010",
@@ -11547,6 +11667,14 @@
                     {
                         "coNcm": "47032900",
                         "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Pastas químicas de madeira, à soda ou ao sulfato, exceto pastas para dissolução, semibranqueadas ou branqueadas, de não coníferas",
+                        "metricFOB": "1065927",
+                        "metricKG": "1351564"
+                    },
+                    {
+                        "coNcm": "47032900",
+                        "year": "2026",
                         "monthNumber": "07",
                         "ncm": "Pastas químicas de madeira, à soda ou ao sulfato, exceto pastas para dissolução, semibranqueadas ou branqueadas, de não coníferas",
                         "metricFOB": "1032668",
@@ -11599,6 +11727,14 @@
                         "ncm": "Café não torrado, não descafeinado, em grão",
                         "metricFOB": "305848",
                         "metricKG": "37719"
+                    },
+                    {
+                        "coNcm": "17011400",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Outros açúcares de cana",
+                        "metricFOB": "243703",
+                        "metricKG": "204871"
                     },
                     {
                         "coNcm": "17011400",
@@ -11759,6 +11895,14 @@
                         "ncm": "Fuel oil",
                         "metricFOB": "60",
                         "metricKG": "24"
+                    },
+                    {
+                        "coNcm": "27101922",
+                        "year": "2026",
+                        "monthNumber": "11",
+                        "ncm": "Fuel oil",
+                        "metricFOB": "60",
+                        "metricKG": "23"
                     },
                     {
                         "coNcm": "23040090",

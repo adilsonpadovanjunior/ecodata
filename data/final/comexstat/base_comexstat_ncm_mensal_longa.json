@@ -766,8 +766,8 @@
         "nome_curto":"carne_bovina_congelada",
         "descricao_oficial_ncm":"Carnes desossadas de bovino, congeladas",
         "grupo_produto":"proteina_animal",
-        "valor_fob_usd":1524891494,
-        "peso_liquido_kg":237104347
+        "valor_fob_usd":1524743255,
+        "peso_liquido_kg":237076773
     },
     {
         "data":"2026-06-30T00:00:00.000",
@@ -796,8 +796,8 @@
         "nome_curto":"carne_bovina_congelada",
         "descricao_oficial_ncm":"Carnes desossadas de bovino, congeladas",
         "grupo_produto":"proteina_animal",
-        "valor_fob_usd":967117008,
-        "peso_liquido_kg":162272961
+        "valor_fob_usd":966967813,
+        "peso_liquido_kg":162245455
     },
     {
         "data":"2026-09-30T00:00:00.000",
@@ -806,7 +806,7 @@
         "nome_curto":"carne_bovina_congelada",
         "descricao_oficial_ncm":"Carnes desossadas de bovino, congeladas",
         "grupo_produto":"proteina_animal",
-        "valor_fob_usd":950617947,
+        "valor_fob_usd":950627766,
         "peso_liquido_kg":156443201
     },
     {
@@ -816,8 +816,18 @@
         "nome_curto":"carne_bovina_congelada",
         "descricao_oficial_ncm":"Carnes desossadas de bovino, congeladas",
         "grupo_produto":"proteina_animal",
-        "valor_fob_usd":1038338316,
-        "peso_liquido_kg":165380396
+        "valor_fob_usd":1038182632,
+        "peso_liquido_kg":165357395
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"02023000",
+        "nome_curto":"carne_bovina_congelada",
+        "descricao_oficial_ncm":"Carnes desossadas de bovino, congeladas",
+        "grupo_produto":"proteina_animal",
+        "valor_fob_usd":1521914998,
+        "peso_liquido_kg":225036485
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -1640,6 +1650,16 @@
         "peso_liquido_kg":1364890
     },
     {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"importacao",
+        "codigo_ncm":"02023000",
+        "nome_curto":"carne_bovina_congelada",
+        "descricao_oficial_ncm":"Carnes desossadas de bovino, congeladas",
+        "grupo_produto":"proteina_animal",
+        "valor_fob_usd":13810180,
+        "peso_liquido_kg":1156238
+    },
+    {
         "data":"2020-01-31T00:00:00.000",
         "fluxo":"exportacao",
         "codigo_ncm":"09011110",
@@ -2376,8 +2396,8 @@
         "nome_curto":"cafe_nao_torrado",
         "descricao_oficial_ncm":"Café não torrado, não descafeinado, em grão",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":1020635732,
-        "peso_liquido_kg":141967940
+        "valor_fob_usd":1020323420,
+        "peso_liquido_kg":141925040
     },
     {
         "data":"2026-03-31T00:00:00.000",
@@ -2426,7 +2446,7 @@
         "nome_curto":"cafe_nao_torrado",
         "descricao_oficial_ncm":"Café não torrado, não descafeinado, em grão",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":814022100,
+        "valor_fob_usd":814067598,
         "peso_liquido_kg":152934524
     },
     {
@@ -2436,7 +2456,7 @@
         "nome_curto":"cafe_nao_torrado",
         "descricao_oficial_ncm":"Café não torrado, não descafeinado, em grão",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":1094488015,
+        "valor_fob_usd":1094533247,
         "peso_liquido_kg":206264157
     },
     {
@@ -2446,7 +2466,7 @@
         "nome_curto":"cafe_nao_torrado",
         "descricao_oficial_ncm":"Café não torrado, não descafeinado, em grão",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":1292856033,
+        "valor_fob_usd":1292797576,
         "peso_liquido_kg":235659346
     },
     {
@@ -2456,8 +2476,18 @@
         "nome_curto":"cafe_nao_torrado",
         "descricao_oficial_ncm":"Café não torrado, não descafeinado, em grão",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":1596842661,
+        "valor_fob_usd":1596864979,
         "peso_liquido_kg":286942467
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"09011110",
+        "nome_curto":"cafe_nao_torrado",
+        "descricao_oficial_ncm":"Café não torrado, não descafeinado, em grão",
+        "grupo_produto":"agropecuaria",
+        "valor_fob_usd":1398515670,
+        "peso_liquido_kg":244197515
     },
     {
         "data":"2020-07-31T00:00:00.000",
@@ -3426,8 +3456,8 @@
         "nome_curto":"milho_em_grao",
         "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":329104188,
-        "peso_liquido_kg":1512529636
+        "valor_fob_usd":329088091,
+        "peso_liquido_kg":1512454405
     },
     {
         "data":"2026-03-31T00:00:00.000",
@@ -3476,7 +3506,7 @@
         "nome_curto":"milho_em_grao",
         "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":406526271,
+        "valor_fob_usd":406526270,
         "peso_liquido_kg":1941216352
     },
     {
@@ -3486,7 +3516,7 @@
         "nome_curto":"milho_em_grao",
         "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":989858974,
+        "valor_fob_usd":985982630,
         "peso_liquido_kg":4648770261
     },
     {
@@ -3496,7 +3526,7 @@
         "nome_curto":"milho_em_grao",
         "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":1175920740,
+        "valor_fob_usd":1164530154,
         "peso_liquido_kg":5207728794
     },
     {
@@ -3506,8 +3536,18 @@
         "nome_curto":"milho_em_grao",
         "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":1307099053,
-        "peso_liquido_kg":5684116827
+        "valor_fob_usd":1303140295,
+        "peso_liquido_kg":5681895298
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"10059010",
+        "nome_curto":"milho_em_grao",
+        "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
+        "grupo_produto":"agropecuaria",
+        "valor_fob_usd":1607600281,
+        "peso_liquido_kg":6908797205
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -4296,8 +4336,8 @@
         "nome_curto":"milho_em_grao",
         "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":28967689,
-        "peso_liquido_kg":175696340
+        "valor_fob_usd":28965849,
+        "peso_liquido_kg":175685190
     },
     {
         "data":"2026-08-31T00:00:00.000",
@@ -4326,8 +4366,18 @@
         "nome_curto":"milho_em_grao",
         "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":45017273,
-        "peso_liquido_kg":265166300
+        "valor_fob_usd":44960259,
+        "peso_liquido_kg":264856770
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"importacao",
+        "codigo_ncm":"10059010",
+        "nome_curto":"milho_em_grao",
+        "descricao_oficial_ncm":"Milho em grão, exceto para semeadura",
+        "grupo_produto":"agropecuaria",
+        "valor_fob_usd":53394499,
+        "peso_liquido_kg":314874115
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -5066,7 +5116,7 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":2897179101,
+        "valor_fob_usd":2897237401,
         "peso_liquido_kg":7101012525
     },
     {
@@ -5076,7 +5126,7 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":5896140048,
+        "valor_fob_usd":5896140049,
         "peso_liquido_kg":14518012800
     },
     {
@@ -5096,7 +5146,7 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":6289797046,
+        "valor_fob_usd":6289797047,
         "peso_liquido_kg":14825071267
     },
     {
@@ -5116,7 +5166,7 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":5867148082,
+        "valor_fob_usd":5867321749,
         "peso_liquido_kg":13405907808
     },
     {
@@ -5126,7 +5176,7 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":4414965757,
+        "valor_fob_usd":4414965756,
         "peso_liquido_kg":9810807500
     },
     {
@@ -5136,7 +5186,7 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":3470232873,
+        "valor_fob_usd":3473076872,
         "peso_liquido_kg":7358383643
     },
     {
@@ -5146,8 +5196,18 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":3135831461,
-        "peso_liquido_kg":6343956723
+        "valor_fob_usd":3145650627,
+        "peso_liquido_kg":6343829477
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"12019000",
+        "nome_curto":"soja_exceto_semeadura",
+        "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
+        "grupo_produto":"agropecuaria",
+        "valor_fob_usd":1898209636,
+        "peso_liquido_kg":3867029869
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -5886,8 +5946,8 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":23173174,
-        "peso_liquido_kg":62832000
+        "valor_fob_usd":23173160,
+        "peso_liquido_kg":62831960
     },
     {
         "data":"2026-07-31T00:00:00.000",
@@ -5906,8 +5966,8 @@
         "nome_curto":"soja_exceto_semeadura",
         "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
         "grupo_produto":"agropecuaria",
-        "valor_fob_usd":44621019,
-        "peso_liquido_kg":109088024
+        "valor_fob_usd":44521070,
+        "peso_liquido_kg":108881944
     },
     {
         "data":"2026-09-30T00:00:00.000",
@@ -5928,6 +5988,16 @@
         "grupo_produto":"agropecuaria",
         "valor_fob_usd":57965200,
         "peso_liquido_kg":130668980
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"importacao",
+        "codigo_ncm":"12019000",
+        "nome_curto":"soja_exceto_semeadura",
+        "descricao_oficial_ncm":"Soja, mesmo triturada, exceto para semeadura",
+        "grupo_produto":"agropecuaria",
+        "valor_fob_usd":42327905,
+        "peso_liquido_kg":93652014
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -6676,7 +6746,7 @@
         "nome_curto":"acucares_cana",
         "descricao_oficial_ncm":"Outros açúcares de cana",
         "grupo_produto":"agroindustria",
-        "valor_fob_usd":563827021,
+        "valor_fob_usd":563941916,
         "peso_liquido_kg":1602978518
     },
     {
@@ -6696,7 +6766,7 @@
         "nome_curto":"acucares_cana",
         "descricao_oficial_ncm":"Outros açúcares de cana",
         "grupo_produto":"agroindustria",
-        "valor_fob_usd":617999273,
+        "valor_fob_usd":618173603,
         "peso_liquido_kg":1802612863
     },
     {
@@ -6706,7 +6776,7 @@
         "nome_curto":"acucares_cana",
         "descricao_oficial_ncm":"Outros açúcares de cana",
         "grupo_produto":"agroindustria",
-        "valor_fob_usd":950609340,
+        "valor_fob_usd":950811259,
         "peso_liquido_kg":2770311509
     },
     {
@@ -6716,7 +6786,7 @@
         "nome_curto":"acucares_cana",
         "descricao_oficial_ncm":"Outros açúcares de cana",
         "grupo_produto":"agroindustria",
-        "valor_fob_usd":848568950,
+        "valor_fob_usd":848627463,
         "peso_liquido_kg":2529930057
     },
     {
@@ -6726,8 +6796,8 @@
         "nome_curto":"acucares_cana",
         "descricao_oficial_ncm":"Outros açúcares de cana",
         "grupo_produto":"agroindustria",
-        "valor_fob_usd":752545710,
-        "peso_liquido_kg":2220715368
+        "valor_fob_usd":752252871,
+        "peso_liquido_kg":2219496945
     },
     {
         "data":"2026-09-30T00:00:00.000",
@@ -6736,8 +6806,8 @@
         "nome_curto":"acucares_cana",
         "descricao_oficial_ncm":"Outros açúcares de cana",
         "grupo_produto":"agroindustria",
-        "valor_fob_usd":794687101,
-        "peso_liquido_kg":2302738132
+        "valor_fob_usd":791860170,
+        "peso_liquido_kg":2302279795
     },
     {
         "data":"2026-10-31T00:00:00.000",
@@ -6746,8 +6816,18 @@
         "nome_curto":"acucares_cana",
         "descricao_oficial_ncm":"Outros açúcares de cana",
         "grupo_produto":"agroindustria",
-        "valor_fob_usd":990237409,
-        "peso_liquido_kg":2764867089
+        "valor_fob_usd":983137187,
+        "peso_liquido_kg":2764867090
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"17011400",
+        "nome_curto":"acucares_cana",
+        "descricao_oficial_ncm":"Outros açúcares de cana",
+        "grupo_produto":"agroindustria",
+        "valor_fob_usd":1005244664,
+        "peso_liquido_kg":2629606182
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -7558,6 +7638,16 @@
         "grupo_produto":"agroindustria",
         "valor_fob_usd":173735,
         "peso_liquido_kg":143063
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"importacao",
+        "codigo_ncm":"17011400",
+        "nome_curto":"acucares_cana",
+        "descricao_oficial_ncm":"Outros açúcares de cana",
+        "grupo_produto":"agroindustria",
+        "valor_fob_usd":243703,
+        "peso_liquido_kg":204871
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -8376,8 +8466,18 @@
         "nome_curto":"residuos_oleo_soja",
         "descricao_oficial_ncm":"Bagaços e outros resíduos sólidos, da extração do óleo de soja",
         "grupo_produto":"agroindustria",
-        "valor_fob_usd":736332086,
-        "peso_liquido_kg":1844079811
+        "valor_fob_usd":704157385,
+        "peso_liquido_kg":1791934304
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"23040090",
+        "nome_curto":"residuos_oleo_soja",
+        "descricao_oficial_ncm":"Bagaços e outros resíduos sólidos, da extração do óleo de soja",
+        "grupo_produto":"agroindustria",
+        "valor_fob_usd":1026010475,
+        "peso_liquido_kg":2423734675
     },
     {
         "data":"2020-02-29T00:00:00.000",
@@ -9196,7 +9296,7 @@
         "nome_curto":"minerio_ferro_nao_aglomerado",
         "descricao_oficial_ncm":"Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
         "grupo_produto":"mineracao",
-        "valor_fob_usd":2111992483,
+        "valor_fob_usd":2111992484,
         "peso_liquido_kg":31609434000
     },
     {
@@ -9216,7 +9316,7 @@
         "nome_curto":"minerio_ferro_nao_aglomerado",
         "descricao_oficial_ncm":"Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
         "grupo_produto":"mineracao",
-        "valor_fob_usd":2523707273,
+        "valor_fob_usd":2518220750,
         "peso_liquido_kg":39666979151
     },
     {
@@ -9226,7 +9326,7 @@
         "nome_curto":"minerio_ferro_nao_aglomerado",
         "descricao_oficial_ncm":"Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
         "grupo_produto":"mineracao",
-        "valor_fob_usd":2111497932,
+        "valor_fob_usd":2104745225,
         "peso_liquido_kg":34974584205
     },
     {
@@ -9236,7 +9336,7 @@
         "nome_curto":"minerio_ferro_nao_aglomerado",
         "descricao_oficial_ncm":"Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
         "grupo_produto":"mineracao",
-        "valor_fob_usd":2038409517,
+        "valor_fob_usd":2033765982,
         "peso_liquido_kg":34351503645
     },
     {
@@ -9246,7 +9346,7 @@
         "nome_curto":"minerio_ferro_nao_aglomerado",
         "descricao_oficial_ncm":"Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
         "grupo_produto":"mineracao",
-        "valor_fob_usd":1769531112,
+        "valor_fob_usd":1766599636,
         "peso_liquido_kg":31553577348
     },
     {
@@ -9258,6 +9358,16 @@
         "grupo_produto":"mineracao",
         "valor_fob_usd":1821073721,
         "peso_liquido_kg":33782347971
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"26011100",
+        "nome_curto":"minerio_ferro_nao_aglomerado",
+        "descricao_oficial_ncm":"Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
+        "grupo_produto":"mineracao",
+        "valor_fob_usd":1559511274,
+        "peso_liquido_kg":31394579112
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -9938,6 +10048,16 @@
         "grupo_produto":"mineracao",
         "valor_fob_usd":4897176,
         "peso_liquido_kg":58028651
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"importacao",
+        "codigo_ncm":"26011100",
+        "nome_curto":"minerio_ferro_nao_aglomerado",
+        "descricao_oficial_ncm":"Minérios de ferro e seus concentrados, exceto as piritas de ferro ustuladas (cinzas de piritas), não aglomerados",
+        "grupo_produto":"mineracao",
+        "valor_fob_usd":11912361,
+        "peso_liquido_kg":160243214
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -10746,8 +10866,8 @@
         "nome_curto":"oleos_brutos_petroleo",
         "descricao_oficial_ncm":"Óleos brutos de petróleo",
         "grupo_produto":"energia",
-        "valor_fob_usd":6517629512,
-        "peso_liquido_kg":11707406796
+        "valor_fob_usd":6552003478,
+        "peso_liquido_kg":11735029375
     },
     {
         "data":"2026-10-31T00:00:00.000",
@@ -10756,8 +10876,18 @@
         "nome_curto":"oleos_brutos_petroleo",
         "descricao_oficial_ncm":"Óleos brutos de petróleo",
         "grupo_produto":"energia",
-        "valor_fob_usd":8538614829,
-        "peso_liquido_kg":14489695396
+        "valor_fob_usd":8708055742,
+        "peso_liquido_kg":14463710153
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"27090010",
+        "nome_curto":"oleos_brutos_petroleo",
+        "descricao_oficial_ncm":"Óleos brutos de petróleo",
+        "grupo_produto":"energia",
+        "valor_fob_usd":7884325505,
+        "peso_liquido_kg":11350058202
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -11576,8 +11706,18 @@
         "nome_curto":"oleos_brutos_petroleo",
         "descricao_oficial_ncm":"Óleos brutos de petróleo",
         "grupo_produto":"energia",
-        "valor_fob_usd":971706042,
-        "peso_liquido_kg":1114159107
+        "valor_fob_usd":977390662,
+        "peso_liquido_kg":1113709236
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"importacao",
+        "codigo_ncm":"27090010",
+        "nome_curto":"oleos_brutos_petroleo",
+        "descricao_oficial_ncm":"Óleos brutos de petróleo",
+        "grupo_produto":"energia",
+        "valor_fob_usd":679517685,
+        "peso_liquido_kg":908934738
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -12326,7 +12466,7 @@
         "nome_curto":"fuel_oil",
         "descricao_oficial_ncm":"Fuel oil",
         "grupo_produto":"energia",
-        "valor_fob_usd":936406804,
+        "valor_fob_usd":936412936,
         "peso_liquido_kg":1673531500
     },
     {
@@ -12376,7 +12516,7 @@
         "nome_curto":"fuel_oil",
         "descricao_oficial_ncm":"Fuel oil",
         "grupo_produto":"energia",
-        "valor_fob_usd":826952558,
+        "valor_fob_usd":853542040,
         "peso_liquido_kg":1347212911
     },
     {
@@ -12386,8 +12526,8 @@
         "nome_curto":"fuel_oil",
         "descricao_oficial_ncm":"Fuel oil",
         "grupo_produto":"energia",
-        "valor_fob_usd":631702497,
-        "peso_liquido_kg":917771552
+        "valor_fob_usd":621465581,
+        "peso_liquido_kg":890732607
     },
     {
         "data":"2026-10-31T00:00:00.000",
@@ -12396,8 +12536,18 @@
         "nome_curto":"fuel_oil",
         "descricao_oficial_ncm":"Fuel oil",
         "grupo_produto":"energia",
-        "valor_fob_usd":1029849822,
-        "peso_liquido_kg":1510571265
+        "valor_fob_usd":1020979692,
+        "peso_liquido_kg":1499398205
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"27101922",
+        "nome_curto":"fuel_oil",
+        "descricao_oficial_ncm":"Fuel oil",
+        "grupo_produto":"energia",
+        "valor_fob_usd":996205076,
+        "peso_liquido_kg":1429165753
     },
     {
         "data":"2020-12-31T00:00:00.000",
@@ -12838,6 +12988,16 @@
         "grupo_produto":"energia",
         "valor_fob_usd":60,
         "peso_liquido_kg":24
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"importacao",
+        "codigo_ncm":"27101922",
+        "nome_curto":"fuel_oil",
+        "descricao_oficial_ncm":"Fuel oil",
+        "grupo_produto":"energia",
+        "valor_fob_usd":60,
+        "peso_liquido_kg":23
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -13646,8 +13806,8 @@
         "nome_curto":"celulose_nao_coniferas",
         "descricao_oficial_ncm":"Pastas químicas de madeira, à soda ou ao sulfato, exceto pastas para dissolução, semibranqueadas ou branqueadas, de não coníferas",
         "grupo_produto":"celulose",
-        "valor_fob_usd":892280162,
-        "peso_liquido_kg":1801287673
+        "valor_fob_usd":892309476,
+        "peso_liquido_kg":1801339673
     },
     {
         "data":"2026-10-31T00:00:00.000",
@@ -13658,6 +13818,16 @@
         "grupo_produto":"celulose",
         "valor_fob_usd":802915096,
         "peso_liquido_kg":1648754135
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"exportacao",
+        "codigo_ncm":"47032900",
+        "nome_curto":"celulose_nao_coniferas",
+        "descricao_oficial_ncm":"Pastas químicas de madeira, à soda ou ao sulfato, exceto pastas para dissolução, semibranqueadas ou branqueadas, de não coníferas",
+        "grupo_produto":"celulose",
+        "valor_fob_usd":902533496,
+        "peso_liquido_kg":1791592986
     },
     {
         "data":"2020-01-31T00:00:00.000",
@@ -14378,5 +14548,15 @@
         "grupo_produto":"celulose",
         "valor_fob_usd":620269,
         "peso_liquido_kg":872013
+    },
+    {
+        "data":"2026-11-30T00:00:00.000",
+        "fluxo":"importacao",
+        "codigo_ncm":"47032900",
+        "nome_curto":"celulose_nao_coniferas",
+        "descricao_oficial_ncm":"Pastas químicas de madeira, à soda ou ao sulfato, exceto pastas para dissolução, semibranqueadas ou branqueadas, de não coníferas",
+        "grupo_produto":"celulose",
+        "valor_fob_usd":1065927,
+        "peso_liquido_kg":1351564
     }
 ]
