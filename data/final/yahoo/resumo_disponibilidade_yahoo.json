@@ -17,11 +17,11 @@
     },
     {
         "variavel":"smal11",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":113.300003,
+        "valor_final":103.400002
     },
     {
         "variavel":"ivvb11",
@@ -89,11 +89,11 @@
     },
     {
         "variavel":"petroleo_brent",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-12-31T00:00:00.000",
-        "observacoes":61,
-        "valor_inicial":77.779999,
-        "valor_final":91.629997
+        "primeira_data":null,
+        "ultima_data":null,
+        "observacoes":0,
+        "valor_inicial":null,
+        "valor_final":null
     },
     {
         "variavel":"soja",

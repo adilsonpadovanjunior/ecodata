@@ -19,12 +19,12 @@
     },
     {
         "variavel":"yahoo_smal11",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null,
-        "percentual_preenchido":0.0
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":113.300003,
+        "valor_final":103.400002,
+        "percentual_preenchido":72.619048
     },
     {
         "variavel":"yahoo_ivvb11",
@@ -100,12 +100,12 @@
     },
     {
         "variavel":"yahoo_petroleo_brent",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-12-31T00:00:00.000",
-        "observacoes":61,
-        "valor_inicial":77.779999,
-        "valor_final":91.629997,
-        "percentual_preenchido":72.619048
+        "primeira_data":null,
+        "ultima_data":null,
+        "observacoes":0,
+        "valor_inicial":null,
+        "valor_final":null,
+        "percentual_preenchido":0.0
     },
     {
         "variavel":"yahoo_soja",
@@ -145,12 +145,12 @@
     },
     {
         "variavel":"yahoo_ret_smal11",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null,
-        "percentual_preenchido":0.0
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":60,
+        "valor_inicial":3.265664,
+        "valor_final":-6.964187,
+        "percentual_preenchido":71.428571
     },
     {
         "variavel":"yahoo_ret_ivvb11",
@@ -226,12 +226,12 @@
     },
     {
         "variavel":"yahoo_ret_petroleo_brent",
-        "primeira_data":"2022-01-31T00:00:00.000",
-        "ultima_data":"2026-12-31T00:00:00.000",
-        "observacoes":60,
-        "valor_inicial":17.26665,
-        "valor_final":-4.212844,
-        "percentual_preenchido":71.428571
+        "primeira_data":null,
+        "ultima_data":null,
+        "observacoes":0,
+        "valor_inicial":null,
+        "valor_final":null,
+        "percentual_preenchido":0.0
     },
     {
         "variavel":"yahoo_ret_soja",
