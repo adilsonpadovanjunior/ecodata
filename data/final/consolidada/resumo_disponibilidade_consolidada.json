@@ -41,7 +41,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5702,
-        "valor_final":5.6585,
+        "valor_final":5.7004,
         "percentual_preenchido":72.619048
     },
     {
@@ -100,12 +100,12 @@
     },
     {
         "variavel":"yahoo_petroleo_brent",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null,
-        "percentual_preenchido":0.0
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":77.779999,
+        "valor_final":91.629997,
+        "percentual_preenchido":72.619048
     },
     {
         "variavel":"yahoo_soja",
@@ -122,7 +122,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":593.25,
-        "valor_final":444.5,
+        "valor_final":460.25,
         "percentual_preenchido":72.619048
     },
     {
@@ -167,7 +167,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-3.726978,
-        "valor_final":1.815535,
+        "valor_final":2.569452,
         "percentual_preenchido":71.428571
     },
     {
@@ -226,12 +226,12 @@
     },
     {
         "variavel":"yahoo_ret_petroleo_brent",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null,
-        "percentual_preenchido":0.0
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":60,
+        "valor_inicial":17.26665,
+        "valor_final":-4.212844,
+        "percentual_preenchido":71.428571
     },
     {
         "variavel":"yahoo_ret_soja",
@@ -248,7 +248,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":5.520438,
-        "valor_final":0.908059,
+        "valor_final":4.483541,
         "percentual_preenchido":71.428571
     },
     {

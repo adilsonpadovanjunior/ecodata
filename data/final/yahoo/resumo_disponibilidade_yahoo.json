@@ -37,7 +37,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5702,
-        "valor_final":5.6585
+        "valor_final":5.7004
     },
     {
         "variavel":"euro_real",
@@ -89,11 +89,11 @@
     },
     {
         "variavel":"petroleo_brent",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":77.779999,
+        "valor_final":91.629997
     },
     {
         "variavel":"soja",
@@ -109,6 +109,6 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":593.25,
-        "valor_final":444.5
+        "valor_final":460.25
     }
 ]
