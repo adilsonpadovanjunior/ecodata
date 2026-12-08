@@ -50,7 +50,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":6.3049,
-        "valor_final":6.2022,
+        "valor_final":6.2018,
         "percentual_preenchido":72.619048
     },
     {
@@ -86,7 +86,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1828.599976,
-        "valor_final":3781.800049,
+        "valor_final":3780.100098,
         "percentual_preenchido":72.619048
     },
     {
@@ -95,17 +95,17 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":75.209999,
-        "valor_final":82.290001,
+        "valor_final":82.32,
         "percentual_preenchido":72.619048
     },
     {
         "variavel":"yahoo_petroleo_brent",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null,
-        "percentual_preenchido":0.0
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":77.779999,
+        "valor_final":90.75,
+        "percentual_preenchido":72.619048
     },
     {
         "variavel":"yahoo_soja",
@@ -176,7 +176,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-5.181687,
-        "valor_final":2.026192,
+        "valor_final":2.019611,
         "percentual_preenchido":71.428571
     },
     {
@@ -212,7 +212,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-1.83747,
-        "valor_final":3.164384,
+        "valor_final":3.118011,
         "percentual_preenchido":71.428571
     },
     {
@@ -221,17 +221,17 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":17.205162,
-        "valor_final":-0.133496,
+        "valor_final":-0.09709,
         "percentual_preenchido":71.428571
     },
     {
         "variavel":"yahoo_ret_petroleo_brent",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null,
-        "percentual_preenchido":0.0
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":60,
+        "valor_inicial":17.26665,
+        "valor_final":-5.132765,
+        "percentual_preenchido":71.428571
     },
     {
         "variavel":"yahoo_ret_soja",
