@@ -5,7 +5,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":104822.0,
-        "valor_final":165566.4375,
+        "valor_final":165566.0,
         "percentual_preenchido":72.619048
     },
     {
@@ -14,7 +14,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":100.800003,
-        "valor_final":162.940002,
+        "valor_final":165.880005,
         "percentual_preenchido":72.619048
     },
     {
@@ -23,7 +23,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":113.300003,
-        "valor_final":98.0,
+        "valor_final":100.910004,
         "percentual_preenchido":72.619048
     },
     {
@@ -32,7 +32,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":293.559998,
-        "valor_final":460.0,
+        "valor_final":466.200012,
         "percentual_preenchido":72.619048
     },
     {
@@ -50,7 +50,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":6.3049,
-        "valor_final":6.2239,
+        "valor_final":6.2229,
         "percentual_preenchido":72.619048
     },
     {
@@ -86,7 +86,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1828.599976,
-        "valor_final":3668.699951,
+        "valor_final":3670.0,
         "percentual_preenchido":72.619048
     },
     {
@@ -95,7 +95,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":75.209999,
-        "valor_final":80.279999,
+        "valor_final":80.199997,
         "percentual_preenchido":72.619048
     },
     {
@@ -104,7 +104,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":77.779999,
-        "valor_final":88.519997,
+        "valor_final":88.419998,
         "percentual_preenchido":72.619048
     },
     {
@@ -113,7 +113,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1328.75,
-        "valor_final":1263.75,
+        "valor_final":1264.0,
         "percentual_preenchido":72.619048
     },
     {
@@ -131,7 +131,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":7.21795,
-        "valor_final":-7.166642,
+        "valor_final":-7.166887,
         "percentual_preenchido":71.428571
     },
     {
@@ -140,7 +140,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":7.123016,
-        "valor_final":-7.404671,
+        "valor_final":-5.73393,
         "percentual_preenchido":71.428571
     },
     {
@@ -149,7 +149,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":3.265664,
-        "valor_final":-11.822926,
+        "valor_final":-9.204603,
         "percentual_preenchido":71.428571
     },
     {
@@ -158,7 +158,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-11.295818,
-        "valor_final":-0.184443,
+        "valor_final":1.1609,
         "percentual_preenchido":71.428571
     },
     {
@@ -176,7 +176,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-5.181687,
-        "valor_final":2.383155,
+        "valor_final":2.366707,
         "percentual_preenchido":71.428571
     },
     {
@@ -212,7 +212,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-1.83747,
-        "valor_final":0.079107,
+        "valor_final":0.114571,
         "percentual_preenchido":71.428571
     },
     {
@@ -221,7 +221,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":17.205162,
-        "valor_final":-2.572819,
+        "valor_final":-2.669908,
         "percentual_preenchido":71.428571
     },
     {
@@ -230,7 +230,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":17.26665,
-        "valor_final":-7.463942,
+        "valor_final":-7.568477,
         "percentual_preenchido":71.428571
     },
     {
@@ -239,7 +239,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":12.173095,
-        "valor_final":0.218081,
+        "valor_final":0.237906,
         "percentual_preenchido":71.428571
     },
     {
