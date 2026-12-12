@@ -26,10 +26,10 @@
     {
         "variavel":"ipca",
         "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
+        "ultima_data":"2026-11-30T00:00:00.000",
+        "observacoes":60,
         "valor_inicial":0.73,
-        "valor_final":0.14
+        "valor_final":0.36
     },
     {
         "variavel":"igp_m",
@@ -42,26 +42,26 @@
     {
         "variavel":"inpc",
         "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
+        "ultima_data":"2026-11-30T00:00:00.000",
+        "observacoes":60,
         "valor_inicial":0.73,
-        "valor_final":0.22
+        "valor_final":0.41
     },
     {
         "variavel":"ibc_br_sa",
         "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-09-30T00:00:00.000",
-        "observacoes":58,
-        "valor_inicial":99.33404,
-        "valor_final":109.77734
+        "ultima_data":"2026-10-31T00:00:00.000",
+        "observacoes":59,
+        "valor_inicial":99.33702,
+        "valor_final":109.94936
     },
     {
         "variavel":"ibc_br",
         "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-09-30T00:00:00.000",
-        "observacoes":58,
-        "valor_inicial":99.26969,
-        "valor_final":109.42914
+        "ultima_data":"2026-10-31T00:00:00.000",
+        "observacoes":59,
+        "valor_inicial":99.27111,
+        "valor_final":109.21477
     },
     {
         "variavel":"cambio_venda_usd",
@@ -69,7 +69,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5805,
-        "valor_final":5.7344
+        "valor_final":5.7407
     },
     {
         "variavel":"cambio_compra_usd",
@@ -77,7 +77,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5799,
-        "valor_final":5.7338
+        "valor_final":5.7401
     },
     {
         "variavel":"saldo_credito_total",
@@ -146,18 +146,18 @@
     {
         "variavel":"var_pct_ibc_br_sa",
         "primeira_data":"2022-01-31T00:00:00.000",
-        "ultima_data":"2026-09-30T00:00:00.000",
-        "observacoes":57,
-        "valor_inicial":-1.917973,
-        "valor_final":-0.246881
+        "ultima_data":"2026-10-31T00:00:00.000",
+        "observacoes":58,
+        "valor_inicial":-1.919838,
+        "valor_final":0.120364
     },
     {
         "variavel":"var_pct_ibc_br",
         "primeira_data":"2022-01-31T00:00:00.000",
-        "ultima_data":"2026-09-30T00:00:00.000",
-        "observacoes":57,
-        "valor_inicial":-7.639814,
-        "valor_final":-1.766943
+        "ultima_data":"2026-10-31T00:00:00.000",
+        "observacoes":58,
+        "valor_inicial":-7.641125,
+        "valor_final":-0.199738
     },
     {
         "variavel":"var_pct_cambio_venda_usd",
@@ -165,7 +165,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-3.99785,
-        "valor_final":3.320661
+        "valor_final":3.434172
     },
     {
         "variavel":"var_pct_cambio_compra_usd",
@@ -173,7 +173,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-3.99828,
-        "valor_final":3.32102
+        "valor_final":3.434544
     },
     {
         "variavel":"var_pct_saldo_credito_total",
@@ -210,10 +210,10 @@
     {
         "variavel":"ipca_acum_12m",
         "primeira_data":"2022-11-30T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":48,
+        "ultima_data":"2026-11-30T00:00:00.000",
+        "observacoes":49,
         "valor_inicial":5.900488,
-        "valor_final":4.628361
+        "valor_final":4.816353
     },
     {
         "variavel":"igp_m_acum_12m",
@@ -226,10 +226,10 @@
     {
         "variavel":"inpc_acum_12m",
         "primeira_data":"2022-11-30T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":48,
+        "ultima_data":"2026-11-30T00:00:00.000",
+        "observacoes":49,
         "valor_inicial":5.974439,
-        "valor_final":4.491732
+        "valor_final":4.888681
     },
     {
         "variavel":"dif_selic_meta",

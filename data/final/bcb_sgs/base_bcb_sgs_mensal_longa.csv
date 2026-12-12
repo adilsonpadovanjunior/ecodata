@@ -59,7 +59,7 @@
 2026-09-30,Banco Central do Brasil - SGS/BCData,10813,cambio_compra_usd,cambio,R$/US$,5.1803,Taxa de câmbio livre - dólar americano - compra.,diaria,mensal,ultimo
 2026-10-31,Banco Central do Brasil - SGS/BCData,10813,cambio_compra_usd,cambio,R$/US$,5.4206,Taxa de câmbio livre - dólar americano - compra.,diaria,mensal,ultimo
 2026-11-30,Banco Central do Brasil - SGS/BCData,10813,cambio_compra_usd,cambio,R$/US$,5.5495,Taxa de câmbio livre - dólar americano - compra.,diaria,mensal,ultimo
-2026-12-31,Banco Central do Brasil - SGS/BCData,10813,cambio_compra_usd,cambio,R$/US$,5.7338,Taxa de câmbio livre - dólar americano - compra.,diaria,mensal,ultimo
+2026-12-31,Banco Central do Brasil - SGS/BCData,10813,cambio_compra_usd,cambio,R$/US$,5.7401,Taxa de câmbio livre - dólar americano - compra.,diaria,mensal,ultimo
 2021-12-31,Banco Central do Brasil - SGS/BCData,1,cambio_venda_usd,cambio,R$/US$,5.5805,Taxa de câmbio livre - dólar americano - venda.,diaria,mensal,ultimo
 2022-01-31,Banco Central do Brasil - SGS/BCData,1,cambio_venda_usd,cambio,R$/US$,5.3574,Taxa de câmbio livre - dólar americano - venda.,diaria,mensal,ultimo
 2022-02-28,Banco Central do Brasil - SGS/BCData,1,cambio_venda_usd,cambio,R$/US$,5.1394,Taxa de câmbio livre - dólar americano - venda.,diaria,mensal,ultimo
@@ -120,7 +120,7 @@
 2026-09-30,Banco Central do Brasil - SGS/BCData,1,cambio_venda_usd,cambio,R$/US$,5.1809,Taxa de câmbio livre - dólar americano - venda.,diaria,mensal,ultimo
 2026-10-31,Banco Central do Brasil - SGS/BCData,1,cambio_venda_usd,cambio,R$/US$,5.4212,Taxa de câmbio livre - dólar americano - venda.,diaria,mensal,ultimo
 2026-11-30,Banco Central do Brasil - SGS/BCData,1,cambio_venda_usd,cambio,R$/US$,5.5501,Taxa de câmbio livre - dólar americano - venda.,diaria,mensal,ultimo
-2026-12-31,Banco Central do Brasil - SGS/BCData,1,cambio_venda_usd,cambio,R$/US$,5.7344,Taxa de câmbio livre - dólar americano - venda.,diaria,mensal,ultimo
+2026-12-31,Banco Central do Brasil - SGS/BCData,1,cambio_venda_usd,cambio,R$/US$,5.7407,Taxa de câmbio livre - dólar americano - venda.,diaria,mensal,ultimo
 2021-12-31,Banco Central do Brasil - SGS/BCData,12,cdi,politica_monetaria,% a.d.,0.034749,Taxa CDI.,diaria,mensal,media
 2022-01-31,Banco Central do Brasil - SGS/BCData,12,cdi,politica_monetaria,% a.d.,0.034749,Taxa CDI.,diaria,mensal,media
 2022-02-28,Banco Central do Brasil - SGS/BCData,12,cdi,politica_monetaria,% a.d.,0.039598,Taxa CDI.,diaria,mensal,media
@@ -182,122 +182,124 @@
 2026-10-31,Banco Central do Brasil - SGS/BCData,12,cdi,politica_monetaria,% a.d.,0.050788,Taxa CDI.,diaria,mensal,media
 2026-11-30,Banco Central do Brasil - SGS/BCData,12,cdi,politica_monetaria,% a.d.,0.050788,Taxa CDI.,diaria,mensal,media
 2026-12-31,Banco Central do Brasil - SGS/BCData,12,cdi,politica_monetaria,% a.d.,0.050788,Taxa CDI.,diaria,mensal,media
-2021-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.26969,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,91.68567,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-02-28,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,95.63899,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.53687,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,100.24183,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.74043,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.30711,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,103.96284,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.5107,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.18703,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,100.085,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-11-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.14251,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2022-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.96101,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,95.10718,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-02-28,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,98.64757,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.61552,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.04737,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,102.7139,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,102.27857,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,105.35137,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,106.05428,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.75673,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.93954,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-11-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.6758,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2023-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.67557,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.29229,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-02-29,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,102.14191,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.54766,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.24996,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.69554,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,105.84702,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,111.50386,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.04815,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,107.05942,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.17978,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-11-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,105.47685,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2024-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.13543,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,102.6157,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-02-28,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,106.77123,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,113.97974,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,112.5937,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,108.56444,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,107.39175,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,113.19221,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.36384,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.44168,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.03513,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-11-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,106.56001,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2025-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,107.17589,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,103.95785,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-02-28,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,106.90182,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,118.10766,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,114.20027,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.84989,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.22304,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,114.49761,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,111.39747,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2026-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.42914,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
-2021-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.33404,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,97.42884,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-02-28,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,98.49278,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.55715,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.44551,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.63437,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.48202,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,101.4127,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,101.10594,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,101.16683,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,101.44691,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-11-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,100.72925,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2022-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,100.59418,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,100.11405,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-02-28,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,103.0897,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,103.0899,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,103.92041,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.42255,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.35188,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.86639,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.49372,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.55912,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.88067,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-11-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,103.63572,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2023-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.92651,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.46565,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-02-29,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.64558,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.65885,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.56964,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,105.56018,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,106.4975,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,106.99461,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,107.16064,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.11385,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.31094,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-11-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.0559,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2024-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,107.39754,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.05569,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-02-28,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.549,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.98458,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.47447,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.84792,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.73331,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.50375,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.79715,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.83935,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.80648,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-11-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.30706,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2025-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.5148,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.205,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-02-28,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.85559,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.64977,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,111.01392,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,111.27562,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.31795,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.91887,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.04903,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
-2026-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.77734,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2021-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.27111,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,91.68568,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-02-28,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,95.63758,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.53821,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,100.24239,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.7406,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.30661,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,103.96316,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.51109,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.18453,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,100.08565,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-11-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.14417,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2022-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.96032,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,95.10753,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-02-28,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,98.64762,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.61453,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.04832,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,102.71391,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,102.27791,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,105.3528,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,106.05465,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.75481,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.94079,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-11-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.67483,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2023-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,101.67459,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,99.29474,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-02-29,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,102.14046,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.54593,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.25236,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.69324,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,105.845,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,111.50718,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.04674,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,107.05762,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.17652,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-11-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,105.47517,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2024-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,104.14042,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,102.66747,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-02-28,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,106.82831,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,114.02878,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,112.63522,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,108.59366,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,107.40067,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,113.17128,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.32569,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.39152,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.98625,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-11-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,106.50897,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2025-12-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,107.13086,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-01-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,103.92635,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-02-28,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,106.95943,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-03-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,118.21067,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-04-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,114.27687,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-05-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.83719,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-06-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,110.22636,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-07-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,114.53159,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-08-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,111.42339,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-09-30,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.43335,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2026-10-31,Banco Central do Brasil - SGS/BCData,24363,ibc_br,atividade,indice,109.21477,Índice de Atividade Econômica do Banco Central - IBC-Br sem ajuste sazonal.,mensal,mensal,valor
+2021-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.33702,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,97.42991,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-02-28,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,98.48797,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.55356,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.44019,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.63353,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,99.47301,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,101.40867,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,101.10543,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,101.17106,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,101.45968,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-11-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,100.74487,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2022-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,100.61046,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,100.12226,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-02-28,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,103.08619,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,103.08061,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,103.9137,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.367,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.34793,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.86709,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.4977,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.56887,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,102.90612,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-11-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,103.66432,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2023-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.95908,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.48547,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-02-29,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.64147,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.64237,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,104.55145,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,105.44152,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,106.49502,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,106.99748,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,107.16962,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.13086,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.36382,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-11-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.10252,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2024-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,107.45389,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.13993,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-02-28,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.59892,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.00371,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.48155,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.68634,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.74225,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.48781,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.77448,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.81996,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,108.85515,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-11-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.31507,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2025-12-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.52957,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-01-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.21046,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-02-28,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.90222,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-03-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.70262,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-04-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,111.03679,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-05-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,111.02828,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-06-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.31674,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-07-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.95302,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-08-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,110.09121,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-09-30,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.81718,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
+2026-10-31,Banco Central do Brasil - SGS/BCData,24364,ibc_br_sa,atividade,indice,109.94936,Índice de Atividade Econômica do Banco Central - IBC-Br com ajuste sazonal.,mensal,mensal,valor
 2021-12-31,Banco Central do Brasil - SGS/BCData,189,igp_m,inflacao,% a.m.,0.87,Índice Geral de Preços - Mercado - IGP-M.,mensal,mensal,valor
 2022-01-31,Banco Central do Brasil - SGS/BCData,189,igp_m,inflacao,% a.m.,1.82,Índice Geral de Preços - Mercado - IGP-M.,mensal,mensal,valor
 2022-02-28,Banco Central do Brasil - SGS/BCData,189,igp_m,inflacao,% a.m.,1.83,Índice Geral de Preços - Mercado - IGP-M.,mensal,mensal,valor
@@ -594,6 +596,7 @@
 2026-08-31,Banco Central do Brasil - SGS/BCData,188,inpc,inflacao,% a.m.,-0.32,Índice Nacional de Preços ao Consumidor - INPC.,mensal,mensal,valor
 2026-09-30,Banco Central do Brasil - SGS/BCData,188,inpc,inflacao,% a.m.,0.82,Índice Nacional de Preços ao Consumidor - INPC.,mensal,mensal,valor
 2026-10-31,Banco Central do Brasil - SGS/BCData,188,inpc,inflacao,% a.m.,0.22,Índice Nacional de Preços ao Consumidor - INPC.,mensal,mensal,valor
+2026-11-30,Banco Central do Brasil - SGS/BCData,188,inpc,inflacao,% a.m.,0.41,Índice Nacional de Preços ao Consumidor - INPC.,mensal,mensal,valor
 2021-12-31,Banco Central do Brasil - SGS/BCData,433,ipca,inflacao,% a.m.,0.73,Índice Nacional de Preços ao Consumidor Amplo - IPCA.,mensal,mensal,valor
 2022-01-31,Banco Central do Brasil - SGS/BCData,433,ipca,inflacao,% a.m.,0.54,Índice Nacional de Preços ao Consumidor Amplo - IPCA.,mensal,mensal,valor
 2022-02-28,Banco Central do Brasil - SGS/BCData,433,ipca,inflacao,% a.m.,1.01,Índice Nacional de Preços ao Consumidor Amplo - IPCA.,mensal,mensal,valor
@@ -653,6 +656,7 @@
 2026-08-31,Banco Central do Brasil - SGS/BCData,433,ipca,inflacao,% a.m.,-0.32,Índice Nacional de Preços ao Consumidor Amplo - IPCA.,mensal,mensal,valor
 2026-09-30,Banco Central do Brasil - SGS/BCData,433,ipca,inflacao,% a.m.,0.82,Índice Nacional de Preços ao Consumidor Amplo - IPCA.,mensal,mensal,valor
 2026-10-31,Banco Central do Brasil - SGS/BCData,433,ipca,inflacao,% a.m.,0.14,Índice Nacional de Preços ao Consumidor Amplo - IPCA.,mensal,mensal,valor
+2026-11-30,Banco Central do Brasil - SGS/BCData,433,ipca,inflacao,% a.m.,0.36,Índice Nacional de Preços ao Consumidor Amplo - IPCA.,mensal,mensal,valor
 2021-12-31,Banco Central do Brasil - SGS/BCData,20714,juros_credito_total,credito,% a.a.,24.21,Taxa média de juros das operações de crédito - total.,mensal,mensal,valor
 2022-01-31,Banco Central do Brasil - SGS/BCData,20714,juros_credito_total,credito,% a.a.,25.23,Taxa média de juros das operações de crédito - total.,mensal,mensal,valor
 2022-02-28,Banco Central do Brasil - SGS/BCData,20714,juros_credito_total,credito,% a.a.,25.63,Taxa média de juros das operações de crédito - total.,mensal,mensal,valor
