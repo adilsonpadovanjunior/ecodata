@@ -59,7 +59,7 @@
 2026-09-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,184.080002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,5.320977
 2026-10-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,165.399994,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-10.147766
 2026-11-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,175.970001,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,6.390573
-2026-12-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,162.669998,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-7.558108
+2026-12-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,162.940002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-7.404671
 2021-12-31,Yahoo Finance via yfinance,BRL=X,dolar_real,cambio,cambio,BRL_por_USD,5.5702,Taxa de câmbio R$/US$ aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,BRL=X,dolar_real,cambio,cambio,BRL_por_USD,5.3626,Taxa de câmbio R$/US$ aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,-3.726978
 2022-02-28,Yahoo Finance via yfinance,BRL=X,dolar_real,cambio,cambio,BRL_por_USD,5.1594,Taxa de câmbio R$/US$ aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,-3.789204
@@ -303,7 +303,7 @@
 2026-09-30,Yahoo Finance via yfinance,^BVSP,ibovespa,bolsa_brasil,indice,BRL,186340.0,Índice Ibovespa.,1d,mensal,ultimo,Close,5.02821
 2026-10-31,Yahoo Finance via yfinance,^BVSP,ibovespa,bolsa_brasil,indice,BRL,167922.0,Índice Ibovespa.,1d,mensal,ultimo,Close,-9.884083
 2026-11-30,Yahoo Finance via yfinance,^BVSP,ibovespa,bolsa_brasil,indice,BRL,178348.0,Índice Ibovespa.,1d,mensal,ultimo,Close,6.208835
-2026-12-31,Yahoo Finance via yfinance,^BVSP,ibovespa,bolsa_brasil,indice,BRL,165174.375,Índice Ibovespa.,1d,mensal,ultimo,Close,-7.386472
+2026-12-31,Yahoo Finance via yfinance,^BVSP,ibovespa,bolsa_brasil,indice,BRL,165174.0,Índice Ibovespa.,1d,mensal,ultimo,Close,-7.386682
 2021-12-31,Yahoo Finance via yfinance,IVVB11.SA,ivvb11,bolsa_brasil,etf,BRL,293.559998,ETF brasileiro com exposição ao índice S&P 500.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,IVVB11.SA,ivvb11,bolsa_brasil,etf,BRL,260.399994,ETF brasileiro com exposição ao índice S&P 500.,1d,mensal,ultimo,Close,-11.295818
 2022-02-28,Yahoo Finance via yfinance,IVVB11.SA,ivvb11,bolsa_brasil,etf,BRL,245.5,ETF brasileiro com exposição ao índice S&P 500.,1d,mensal,ultimo,Close,-5.721964
@@ -364,7 +364,7 @@
 2026-09-30,Yahoo Finance via yfinance,IVVB11.SA,ivvb11,bolsa_brasil,etf,BRL,447.369995,ETF brasileiro com exposição ao índice S&P 500.,1d,mensal,ultimo,Close,-0.440639
 2026-10-31,Yahoo Finance via yfinance,IVVB11.SA,ivvb11,bolsa_brasil,etf,BRL,466.5,ETF brasileiro com exposição ao índice S&P 500.,1d,mensal,ultimo,Close,4.276104
 2026-11-30,Yahoo Finance via yfinance,IVVB11.SA,ivvb11,bolsa_brasil,etf,BRL,460.850006,ETF brasileiro com exposição ao índice S&P 500.,1d,mensal,ultimo,Close,-1.211146
-2026-12-31,Yahoo Finance via yfinance,IVVB11.SA,ivvb11,bolsa_brasil,etf,BRL,459.559998,ETF brasileiro com exposição ao índice S&P 500.,1d,mensal,ultimo,Close,-0.279919
+2026-12-31,Yahoo Finance via yfinance,IVVB11.SA,ivvb11,bolsa_brasil,etf,BRL,460.0,ETF brasileiro com exposição ao índice S&P 500.,1d,mensal,ultimo,Close,-0.184443
 2021-12-31,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,593.25,Contrato futuro de milho.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,626.0,Contrato futuro de milho.,1d,mensal,ultimo,Close,5.520438
 2022-02-28,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,697.5,Contrato futuro de milho.,1d,mensal,ultimo,Close,11.421725
@@ -730,7 +730,7 @@
 2026-09-30,Yahoo Finance via yfinance,SMAL11.SA,smal11,bolsa_brasil,etf,BRL,111.93,ETF brasileiro associado ao segmento de small caps.,1d,mensal,ultimo,Close,5.464999
 2026-10-31,Yahoo Finance via yfinance,SMAL11.SA,smal11,bolsa_brasil,etf,BRL,92.150002,ETF brasileiro associado ao segmento de small caps.,1d,mensal,ultimo,Close,-17.671758
 2026-11-30,Yahoo Finance via yfinance,SMAL11.SA,smal11,bolsa_brasil,etf,BRL,111.139999,ETF brasileiro associado ao segmento de small caps.,1d,mensal,ultimo,Close,20.607702
-2026-12-31,Yahoo Finance via yfinance,SMAL11.SA,smal11,bolsa_brasil,etf,BRL,98.309998,ETF brasileiro associado ao segmento de small caps.,1d,mensal,ultimo,Close,-11.544
+2026-12-31,Yahoo Finance via yfinance,SMAL11.SA,smal11,bolsa_brasil,etf,BRL,98.0,ETF brasileiro associado ao segmento de small caps.,1d,mensal,ultimo,Close,-11.822926
 2021-12-31,Yahoo Finance via yfinance,ZS=F,soja,commodities,futuro,USD,1328.75,Contrato futuro de soja.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,ZS=F,soja,commodities,futuro,USD,1490.5,Contrato futuro de soja.,1d,mensal,ultimo,Close,12.173095
 2022-02-28,Yahoo Finance via yfinance,ZS=F,soja,commodities,futuro,USD,1644.25,Contrato futuro de soja.,1d,mensal,ultimo,Close,10.31533
