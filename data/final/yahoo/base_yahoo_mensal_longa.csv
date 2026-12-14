@@ -242,7 +242,7 @@
 2026-09-30,Yahoo Finance via yfinance,EURBRL=X,euro_real,cambio,cambio,BRL_por_EUR,5.896226,Taxa de câmbio R$/EUR aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,-1.886793
 2026-10-31,Yahoo Finance via yfinance,EURBRL=X,euro_real,cambio,cambio,BRL_por_EUR,6.0193,Taxa de câmbio R$/EUR aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,2.087336
 2026-11-30,Yahoo Finance via yfinance,EURBRL=X,euro_real,cambio,cambio,BRL_por_EUR,6.079027,Taxa de câmbio R$/EUR aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,0.992261
-2026-12-31,Yahoo Finance via yfinance,EURBRL=X,euro_real,cambio,cambio,BRL_por_EUR,6.1924,Taxa de câmbio R$/EUR aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,1.864983
+2026-12-31,Yahoo Finance via yfinance,EURBRL=X,euro_real,cambio,cambio,BRL_por_EUR,6.1926,Taxa de câmbio R$/EUR aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,1.868269
 2021-12-31,Yahoo Finance via yfinance,^BVSP,ibovespa,bolsa_brasil,indice,BRL,104822.0,Índice Ibovespa.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,^BVSP,ibovespa,bolsa_brasil,indice,BRL,112388.0,Índice Ibovespa.,1d,mensal,ultimo,Close,7.21795
 2022-02-28,Yahoo Finance via yfinance,^BVSP,ibovespa,bolsa_brasil,indice,BRL,113142.0,Índice Ibovespa.,1d,mensal,ultimo,Close,0.67089
@@ -425,7 +425,7 @@
 2026-09-30,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,500.75,Contrato futuro de milho.,1d,mensal,ultimo,Close,-2.76699
 2026-10-31,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,447.75,Contrato futuro de milho.,1d,mensal,ultimo,Close,-10.584124
 2026-11-30,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,440.5,Contrato futuro de milho.,1d,mensal,ultimo,Close,-1.619207
-2026-12-31,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,444.5,Contrato futuro de milho.,1d,mensal,ultimo,Close,0.908059
+2026-12-31,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,444.25,Contrato futuro de milho.,1d,mensal,ultimo,Close,0.851305
 2021-12-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,15644.969727,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,14239.879883,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-8.981097
 2022-02-28,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,13751.400391,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-3.430362
@@ -547,7 +547,7 @@
 2026-09-30,Yahoo Finance via yfinance,GC=F,ouro,commodities,futuro,USD,4186.700195,Contrato futuro de ouro.,1d,mensal,ultimo,Close,-6.57815
 2026-10-31,Yahoo Finance via yfinance,GC=F,ouro,commodities,futuro,USD,3898.899902,Contrato futuro de ouro.,1d,mensal,ultimo,Close,-6.874156
 2026-11-30,Yahoo Finance via yfinance,GC=F,ouro,commodities,futuro,USD,3665.800049,Contrato futuro de ouro.,1d,mensal,ultimo,Close,-5.978606
-2026-12-31,Yahoo Finance via yfinance,GC=F,ouro,commodities,futuro,USD,3749.5,Contrato futuro de ouro.,1d,mensal,ultimo,Close,2.283266
+2026-12-31,Yahoo Finance via yfinance,GC=F,ouro,commodities,futuro,USD,3751.0,Contrato futuro de ouro.,1d,mensal,ultimo,Close,2.324184
 2021-12-31,Yahoo Finance via yfinance,BZ=F,petroleo_brent,commodities,futuro,USD,77.779999,Contrato futuro de petróleo Brent.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,BZ=F,petroleo_brent,commodities,futuro,USD,91.209999,Contrato futuro de petróleo Brent.,1d,mensal,ultimo,Close,17.26665
 2022-02-28,Yahoo Finance via yfinance,BZ=F,petroleo_brent,commodities,futuro,USD,100.989998,Contrato futuro de petróleo Brent.,1d,mensal,ultimo,Close,10.722507
@@ -608,7 +608,7 @@
 2026-09-30,Yahoo Finance via yfinance,BZ=F,petroleo_brent,commodities,futuro,USD,103.529999,Contrato futuro de petróleo Brent.,1d,mensal,ultimo,Close,14.410433
 2026-10-31,Yahoo Finance via yfinance,BZ=F,petroleo_brent,commodities,futuro,USD,117.639999,Contrato futuro de petróleo Brent.,1d,mensal,ultimo,Close,13.628901
 2026-11-30,Yahoo Finance via yfinance,BZ=F,petroleo_brent,commodities,futuro,USD,95.660004,Contrato futuro de petróleo Brent.,1d,mensal,ultimo,Close,-18.684118
-2026-12-31,Yahoo Finance via yfinance,BZ=F,petroleo_brent,commodities,futuro,USD,83.510002,Contrato futuro de petróleo Brent.,1d,mensal,ultimo,Close,-12.701235
+2026-12-31,Yahoo Finance via yfinance,BZ=F,petroleo_brent,commodities,futuro,USD,83.620003,Contrato futuro de petróleo Brent.,1d,mensal,ultimo,Close,-12.586243
 2021-12-31,Yahoo Finance via yfinance,CL=F,petroleo_wti,commodities,futuro,USD,75.209999,Contrato futuro de petróleo WTI.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,CL=F,petroleo_wti,commodities,futuro,USD,88.150002,Contrato futuro de petróleo WTI.,1d,mensal,ultimo,Close,17.205162
 2022-02-28,Yahoo Finance via yfinance,CL=F,petroleo_wti,commodities,futuro,USD,95.720001,Contrato futuro de petróleo WTI.,1d,mensal,ultimo,Close,8.587634
@@ -791,7 +791,7 @@
 2026-09-30,Yahoo Finance via yfinance,ZS=F,soja,commodities,futuro,USD,1293.0,Contrato futuro de soja.,1d,mensal,ultimo,Close,1.391884
 2026-10-31,Yahoo Finance via yfinance,ZS=F,soja,commodities,futuro,USD,1222.25,Contrato futuro de soja.,1d,mensal,ultimo,Close,-5.471771
 2026-11-30,Yahoo Finance via yfinance,ZS=F,soja,commodities,futuro,USD,1261.0,Contrato futuro de soja.,1d,mensal,ultimo,Close,3.170382
-2026-12-31,Yahoo Finance via yfinance,ZS=F,soja,commodities,futuro,USD,1265.5,Contrato futuro de soja.,1d,mensal,ultimo,Close,0.35686
+2026-12-31,Yahoo Finance via yfinance,ZS=F,soja,commodities,futuro,USD,1265.25,Contrato futuro de soja.,1d,mensal,ultimo,Close,0.337034
 2021-12-31,Yahoo Finance via yfinance,^GSPC,sp500,bolsa_internacional,indice,USD,4766.180176,Índice S&P 500.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,^GSPC,sp500,bolsa_internacional,indice,USD,4515.549805,Índice S&P 500.,1d,mensal,ultimo,Close,-5.258517
 2022-02-28,Yahoo Finance via yfinance,^GSPC,sp500,bolsa_internacional,indice,USD,4373.939941,Índice S&P 500.,1d,mensal,ultimo,Close,-3.136049

@@ -50,7 +50,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":6.3049,
-        "valor_final":6.1924,
+        "valor_final":6.1926,
         "percentual_preenchido":72.619048
     },
     {
@@ -86,7 +86,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1828.599976,
-        "valor_final":3749.5,
+        "valor_final":3751.0,
         "percentual_preenchido":72.619048
     },
     {
@@ -104,7 +104,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":77.779999,
-        "valor_final":83.510002,
+        "valor_final":83.620003,
         "percentual_preenchido":72.619048
     },
     {
@@ -113,7 +113,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1328.75,
-        "valor_final":1265.5,
+        "valor_final":1265.25,
         "percentual_preenchido":72.619048
     },
     {
@@ -122,7 +122,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":593.25,
-        "valor_final":444.5,
+        "valor_final":444.25,
         "percentual_preenchido":72.619048
     },
     {
@@ -176,7 +176,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-5.181687,
-        "valor_final":1.864983,
+        "valor_final":1.868269,
         "percentual_preenchido":71.428571
     },
     {
@@ -212,7 +212,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-1.83747,
-        "valor_final":2.283266,
+        "valor_final":2.324184,
         "percentual_preenchido":71.428571
     },
     {
@@ -230,7 +230,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":17.26665,
-        "valor_final":-12.701235,
+        "valor_final":-12.586243,
         "percentual_preenchido":71.428571
     },
     {
@@ -239,7 +239,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":12.173095,
-        "valor_final":0.35686,
+        "valor_final":0.337034,
         "percentual_preenchido":71.428571
     },
     {
@@ -248,7 +248,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":5.520438,
-        "valor_final":0.908059,
+        "valor_final":0.851305,
         "percentual_preenchido":71.428571
     },
     {
@@ -360,15 +360,6 @@
         "percentual_preenchido":70.238095
     },
     {
-        "variavel":"bcb_sgs_saldo_credito_pf",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":2708461.0,
-        "valor_final":4718773.0,
-        "percentual_preenchido":70.238095
-    },
-    {
         "variavel":"bcb_sgs_inadimplencia_total",
         "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
@@ -393,15 +384,6 @@
         "observacoes":59,
         "valor_inicial":3.05,
         "valor_final":6.13,
-        "percentual_preenchido":70.238095
-    },
-    {
-        "variavel":"bcb_sgs_juros_credito_total",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":24.21,
-        "valor_final":32.93,
         "percentual_preenchido":70.238095
     },
     {
@@ -465,15 +447,6 @@
         "observacoes":58,
         "valor_inicial":-1.385541,
         "valor_final":-0.08975,
-        "percentual_preenchido":69.047619
-    },
-    {
-        "variavel":"bcb_sgs_var_pct_saldo_credito_pf",
-        "primeira_data":"2022-01-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":58,
-        "valor_inicial":0.9834,
-        "valor_final":0.659663,
         "percentual_preenchido":69.047619
     },
     {
@@ -564,15 +537,6 @@
         "observacoes":58,
         "valor_inicial":0.21,
         "valor_final":0.14,
-        "percentual_preenchido":69.047619
-    },
-    {
-        "variavel":"bcb_sgs_dif_juros_credito_total",
-        "primeira_data":"2022-01-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":58,
-        "valor_inicial":1.02,
-        "valor_final":0.55,
         "percentual_preenchido":69.047619
     },
     {

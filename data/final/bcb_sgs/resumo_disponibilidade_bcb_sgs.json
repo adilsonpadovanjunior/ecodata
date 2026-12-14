@@ -96,14 +96,6 @@
         "valor_final":2747382.0
     },
     {
-        "variavel":"saldo_credito_pf",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":2708461.0,
-        "valor_final":4718773.0
-    },
-    {
         "variavel":"inadimplencia_total",
         "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-10-31T00:00:00.000",
@@ -126,14 +118,6 @@
         "observacoes":59,
         "valor_inicial":3.05,
         "valor_final":6.13
-    },
-    {
-        "variavel":"juros_credito_total",
-        "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":59,
-        "valor_inicial":24.21,
-        "valor_final":32.93
     },
     {
         "variavel":"reservas_internacionais",
@@ -190,14 +174,6 @@
         "observacoes":58,
         "valor_inicial":-1.385541,
         "valor_final":-0.08975
-    },
-    {
-        "variavel":"var_pct_saldo_credito_pf",
-        "primeira_data":"2022-01-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":58,
-        "valor_inicial":0.9834,
-        "valor_final":0.659663
     },
     {
         "variavel":"var_pct_reservas_internacionais",
@@ -278,13 +254,5 @@
         "observacoes":58,
         "valor_inicial":0.21,
         "valor_final":0.14
-    },
-    {
-        "variavel":"dif_juros_credito_total",
-        "primeira_data":"2022-01-31T00:00:00.000",
-        "ultima_data":"2026-10-31T00:00:00.000",
-        "observacoes":58,
-        "valor_inicial":1.02,
-        "valor_final":0.55
     }
 ]
