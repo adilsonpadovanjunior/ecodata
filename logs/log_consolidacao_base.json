@@ -1,5 +1,5 @@
 {
-    "data_execucao": "2026-12-14 01:39:29",
+    "data_execucao": "2026-12-15 07:15:58",
     "status": "concluido",
     "fontes_solicitadas": [
         {
@@ -83,9 +83,11 @@
         "bcb_sgs_cambio_compra_usd",
         "bcb_sgs_saldo_credito_total",
         "bcb_sgs_saldo_credito_pj",
+        "bcb_sgs_saldo_credito_pf",
         "bcb_sgs_inadimplencia_total",
         "bcb_sgs_inadimplencia_pj",
         "bcb_sgs_inadimplencia_pf",
+        "bcb_sgs_juros_credito_total",
         "bcb_sgs_reservas_internacionais",
         "bcb_sgs_var_pct_ibc_br_sa",
         "bcb_sgs_var_pct_ibc_br",
@@ -93,6 +95,7 @@
         "bcb_sgs_var_pct_cambio_compra_usd",
         "bcb_sgs_var_pct_saldo_credito_total",
         "bcb_sgs_var_pct_saldo_credito_pj",
+        "bcb_sgs_var_pct_saldo_credito_pf",
         "bcb_sgs_var_pct_reservas_internacionais",
         "bcb_sgs_ipca_acum_12m",
         "bcb_sgs_igp_m_acum_12m",
@@ -103,6 +106,7 @@
         "bcb_sgs_dif_inadimplencia_total",
         "bcb_sgs_dif_inadimplencia_pj",
         "bcb_sgs_dif_inadimplencia_pf",
+        "bcb_sgs_dif_juros_credito_total",
         "comexstat_comex_exportacoes_fob_usd",
         "comexstat_comex_importacoes_fob_usd",
         "comexstat_comex_saldo_comercial_usd",
