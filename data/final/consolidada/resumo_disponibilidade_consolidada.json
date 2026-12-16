@@ -86,7 +86,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1828.599976,
-        "valor_final":3713.100098,
+        "valor_final":3710.399902,
         "percentual_preenchido":72.619048
     },
     {
@@ -95,7 +95,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":75.209999,
-        "valor_final":76.610001,
+        "valor_final":76.599998,
         "percentual_preenchido":72.619048
     },
     {
@@ -104,7 +104,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":77.779999,
-        "valor_final":82.559998,
+        "valor_final":82.459999,
         "percentual_preenchido":72.619048
     },
     {
@@ -113,7 +113,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1328.75,
-        "valor_final":1244.5,
+        "valor_final":1244.25,
         "percentual_preenchido":72.619048
     },
     {
@@ -212,7 +212,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-1.83747,
-        "valor_final":1.290306,
+        "valor_final":1.216647,
         "percentual_preenchido":71.428571
     },
     {
@@ -221,7 +221,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":17.205162,
-        "valor_final":-7.0267,
+        "valor_final":-7.038839,
         "percentual_preenchido":71.428571
     },
     {
@@ -230,7 +230,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":17.26665,
-        "valor_final":-13.69434,
+        "valor_final":-13.798875,
         "percentual_preenchido":71.428571
     },
     {
@@ -239,7 +239,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":12.173095,
-        "valor_final":-1.308485,
+        "valor_final":-1.328311,
         "percentual_preenchido":71.428571
     },
     {
