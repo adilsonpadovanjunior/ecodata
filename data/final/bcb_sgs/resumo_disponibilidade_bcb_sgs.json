@@ -69,7 +69,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5805,
-        "valor_final":5.7691
+        "valor_final":5.7256
     },
     {
         "variavel":"cambio_compra_usd",
@@ -165,7 +165,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-3.99785,
-        "valor_final":3.945875
+        "valor_final":3.162105
     },
     {
         "variavel":"var_pct_cambio_compra_usd",
