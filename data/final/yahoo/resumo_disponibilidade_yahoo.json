@@ -37,7 +37,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5702,
-        "valor_final":5.6436
+        "valor_final":5.6487
     },
     {
         "variavel":"euro_real",
@@ -77,7 +77,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":1828.599976,
-        "valor_final":3646.699951
+        "valor_final":3651.5
     },
     {
         "variavel":"petroleo_wti",
@@ -85,7 +85,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":75.209999,
-        "valor_final":80.93
+        "valor_final":80.629997
     },
     {
         "variavel":"petroleo_brent",
