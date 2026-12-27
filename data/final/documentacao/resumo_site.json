@@ -2,7 +2,7 @@
     "projeto": "ECODATA",
     "descricao": "Base automatizada de dados econômicos, financeiros e fiscais para acompanhamento de conjuntura econômica.",
     "frequencia_principal": "mensal",
-    "data_geracao_metadados": "2026-12-27 16:46:47",
+    "data_geracao_metadados": "2026-12-27 16:51:08",
     "base_consolidada_disponivel": true,
     "dicionario_disponivel": true,
     "resumo_disponibilidade_disponivel": true,
