@@ -34,10 +34,10 @@
     {
         "variavel":"igp_m",
         "primeira_data":"2021-12-31T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":60,
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
         "valor_inicial":0.87,
-        "valor_final":1.24
+        "valor_final":0.43
     },
     {
         "variavel":"inpc",
@@ -69,7 +69,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5805,
-        "valor_final":5.6691
+        "valor_final":5.6797
     },
     {
         "variavel":"cambio_compra_usd",
@@ -77,7 +77,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5799,
-        "valor_final":5.6685
+        "valor_final":5.6791
     },
     {
         "variavel":"saldo_credito_total",
@@ -165,7 +165,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-3.99785,
-        "valor_final":2.144106
+        "valor_final":2.335093
     },
     {
         "variavel":"var_pct_cambio_compra_usd",
@@ -173,7 +173,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":60,
         "valor_inicial":-3.99828,
-        "valor_final":2.144337
+        "valor_final":2.335346
     },
     {
         "variavel":"var_pct_saldo_credito_total",
@@ -218,10 +218,10 @@
     {
         "variavel":"igp_m_acum_12m",
         "primeira_data":"2022-11-30T00:00:00.000",
-        "ultima_data":"2026-11-30T00:00:00.000",
-        "observacoes":49,
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":50,
         "valor_inicial":5.899363,
-        "valor_final":6.264629
+        "valor_final":6.73224
     },
     {
         "variavel":"inpc_acum_12m",

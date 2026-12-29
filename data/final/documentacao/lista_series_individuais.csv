@@ -19,8 +19,8 @@ bcb_sgs_saldo_credito_total,bcb_sgs,credito,mensal,60,2021-12-31,2026-11-30,data
 bcb_sgs_var_pct_saldo_credito_pf,bcb_sgs,credito,mensal,59,2022-01-31,2026-11-30,data/final/series/bcb_sgs_var_pct_saldo_credito_pf.csv,data/final/series/bcb_sgs_var_pct_saldo_credito_pf.xlsx
 bcb_sgs_var_pct_saldo_credito_pj,bcb_sgs,credito,mensal,59,2022-01-31,2026-11-30,data/final/series/bcb_sgs_var_pct_saldo_credito_pj.csv,data/final/series/bcb_sgs_var_pct_saldo_credito_pj.xlsx
 bcb_sgs_var_pct_saldo_credito_total,bcb_sgs,credito,mensal,59,2022-01-31,2026-11-30,data/final/series/bcb_sgs_var_pct_saldo_credito_total.csv,data/final/series/bcb_sgs_var_pct_saldo_credito_total.xlsx
-bcb_sgs_igp_m,bcb_sgs,inflacao,mensal,60,2021-12-31,2026-11-30,data/final/series/bcb_sgs_igp_m.csv,data/final/series/bcb_sgs_igp_m.xlsx
-bcb_sgs_igp_m_acum_12m,bcb_sgs,inflacao,mensal,49,2022-11-30,2026-11-30,data/final/series/bcb_sgs_igp_m_acum_12m.csv,data/final/series/bcb_sgs_igp_m_acum_12m.xlsx
+bcb_sgs_igp_m,bcb_sgs,inflacao,mensal,61,2021-12-31,2026-12-31,data/final/series/bcb_sgs_igp_m.csv,data/final/series/bcb_sgs_igp_m.xlsx
+bcb_sgs_igp_m_acum_12m,bcb_sgs,inflacao,mensal,50,2022-11-30,2026-12-31,data/final/series/bcb_sgs_igp_m_acum_12m.csv,data/final/series/bcb_sgs_igp_m_acum_12m.xlsx
 bcb_sgs_inpc,bcb_sgs,inflacao,mensal,60,2021-12-31,2026-11-30,data/final/series/bcb_sgs_inpc.csv,data/final/series/bcb_sgs_inpc.xlsx
 bcb_sgs_inpc_acum_12m,bcb_sgs,inflacao,mensal,49,2022-11-30,2026-11-30,data/final/series/bcb_sgs_inpc_acum_12m.csv,data/final/series/bcb_sgs_inpc_acum_12m.xlsx
 bcb_sgs_ipca,bcb_sgs,inflacao,mensal,60,2021-12-31,2026-11-30,data/final/series/bcb_sgs_ipca.csv,data/final/series/bcb_sgs_ipca.xlsx
