@@ -5,7 +5,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":104822.0,
-        "valor_final":168373.796875
+        "valor_final":168399.875
     },
     {
         "variavel":"bova11",
@@ -13,7 +13,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":100.800003,
-        "valor_final":166.100006
+        "valor_final":166.169998
     },
     {
         "variavel":"smal11",
@@ -29,7 +29,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":293.559998,
-        "valor_final":474.109985
+        "valor_final":474.350006
     },
     {
         "variavel":"dolar_real",
@@ -37,7 +37,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":5.5702,
-        "valor_final":5.7154
+        "valor_final":5.714
     },
     {
         "variavel":"euro_real",
@@ -45,7 +45,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":6.3049,
-        "valor_final":6.0518
+        "valor_final":6.0581
     },
     {
         "variavel":"sp500",
@@ -53,7 +53,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":4766.180176,
-        "valor_final":7349.5
+        "valor_final":7346.680176
     },
     {
         "variavel":"nasdaq",
@@ -61,7 +61,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":15644.969727,
-        "valor_final":24780.632812
+        "valor_final":24767.546875
     },
     {
         "variavel":"dow_jones",
@@ -69,7 +69,7 @@
         "ultima_data":"2026-12-31T00:00:00.000",
         "observacoes":61,
         "valor_inicial":36338.300781,
-        "valor_final":50107.171875
+        "valor_final":50094.730469
     },
     {
         "variavel":"ouro",
@@ -89,11 +89,11 @@
     },
     {
         "variavel":"petroleo_brent",
-        "primeira_data":null,
-        "ultima_data":null,
-        "observacoes":0,
-        "valor_inicial":null,
-        "valor_final":null
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":77.779999,
+        "valor_final":84.940002
     },
     {
         "variavel":"soja",
