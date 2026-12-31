@@ -1,65 +1,4 @@
 ﻿data,fonte,ticker,nome,grupo,tipo,moeda,valor,descricao,frequencia_original,frequencia_final,agregacao_mensal,campo_preco,retorno_mensal_pct
-2021-12-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,100.800003,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,
-2022-01-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,107.980003,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,7.123016
-2022-02-28,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,108.900002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,0.852008
-2022-03-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,115.599998,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,6.152431
-2022-04-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,103.400002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-10.553631
-2022-05-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,107.18,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.655705
-2022-06-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,95.0,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-11.364061
-2022-07-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,99.300003,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,4.526319
-2022-08-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,105.830002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,6.576031
-2022-09-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,106.459999,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,0.595292
-2022-10-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,112.150002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,5.344733
-2022-11-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,108.580002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-3.183236
-2022-12-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,105.949997,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-2.422182
-2023-01-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,109.839996,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.671543
-2023-02-28,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,101.150002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-7.911503
-2023-03-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,98.489998,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-2.629761
-2023-04-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,100.900002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,2.446953
-2023-05-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,104.839996,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.904851
-2023-06-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,114.169998,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,8.899277
-2023-07-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,117.949997,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.310851
-2023-08-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,112.309998,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-4.781687
-2023-09-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,113.150002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,0.747933
-2023-10-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,109.620003,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-3.119751
-2023-11-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,123.57,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,12.725777
-2023-12-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,130.389999,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,5.519139
-2024-01-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,123.949997,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-4.939031
-2024-02-29,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,125.25,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,1.048812
-2024-03-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,124.330002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-0.734529
-2024-04-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,122.379997,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-1.56841
-2024-05-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,118.660004,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-3.039707
-2024-06-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,120.379997,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,1.449514
-2024-07-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,124.040001,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.040375
-2024-08-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,132.600006,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,6.901004
-2024-09-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,128.429993,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-3.144806
-2024-10-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,126.260002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-1.689629
-2024-11-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,122.32,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-3.120547
-2024-12-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,117.269997,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-4.128518
-2025-01-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,123.0,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,4.886163
-2025-02-28,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,120.010002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-2.430893
-2025-03-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,127.300003,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,6.074494
-2025-04-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,131.630005,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.401415
-2025-05-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,133.990005,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,1.792905
-2025-06-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,135.850006,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,1.388164
-2025-07-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,129.880005,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-4.394554
-2025-08-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,138.5,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,6.636892
-2025-09-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,143.240005,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.422387
-2025-10-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,146.410004,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,2.213068
-2025-11-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,155.850006,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,6.447649
-2025-12-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,158.0,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,1.379528
-2026-01-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,178.199997,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,12.784808
-2026-02-28,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,185.160004,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.905728
-2026-03-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,184.279999,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-0.475267
-2026-04-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,184.089996,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-0.103105
-2026-05-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,170.75,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-7.246454
-2026-06-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,169.050003,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-0.995606
-2026-07-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,175.020004,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,3.5315
-2026-08-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,174.779999,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-0.13713
-2026-09-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,184.080002,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,5.320977
-2026-10-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,165.399994,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-10.147766
-2026-11-30,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,175.970001,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,6.390573
-2026-12-31,Yahoo Finance via yfinance,BOVA11.SA,bova11,bolsa_brasil,etf,BRL,165.75,ETF brasileiro associado ao desempenho do Ibovespa.,1d,mensal,ultimo,Close,-5.807809
 2021-12-31,Yahoo Finance via yfinance,BRL=X,dolar_real,cambio,cambio,BRL_por_USD,5.5702,Taxa de câmbio R$/US$ aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,BRL=X,dolar_real,cambio,cambio,BRL_por_USD,5.3626,Taxa de câmbio R$/US$ aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,-3.726978
 2022-02-28,Yahoo Finance via yfinance,BRL=X,dolar_real,cambio,cambio,BRL_por_USD,5.1594,Taxa de câmbio R$/US$ aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,-3.789204
@@ -181,7 +120,7 @@
 2026-09-30,Yahoo Finance via yfinance,^DJI,dow_jones,bolsa_internacional,indice,USD,50906.050781,Índice Dow Jones Industrial Average.,1d,mensal,ultimo,Close,-4.286564
 2026-10-31,Yahoo Finance via yfinance,^DJI,dow_jones,bolsa_internacional,indice,USD,51770.308594,Índice Dow Jones Industrial Average.,1d,mensal,ultimo,Close,1.697751
 2026-11-30,Yahoo Finance via yfinance,^DJI,dow_jones,bolsa_internacional,indice,USD,50823.730469,Índice Dow Jones Industrial Average.,1d,mensal,ultimo,Close,-1.828419
-2026-12-31,Yahoo Finance via yfinance,^DJI,dow_jones,bolsa_internacional,indice,USD,49288.589844,Índice Dow Jones Industrial Average.,1d,mensal,ultimo,Close,-3.020519
+2026-12-31,Yahoo Finance via yfinance,^DJI,dow_jones,bolsa_internacional,indice,USD,49264.699219,Índice Dow Jones Industrial Average.,1d,mensal,ultimo,Close,-3.067526
 2021-12-31,Yahoo Finance via yfinance,EURBRL=X,euro_real,cambio,cambio,BRL_por_EUR,6.3049,Taxa de câmbio R$/EUR aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,EURBRL=X,euro_real,cambio,cambio,BRL_por_EUR,5.9782,Taxa de câmbio R$/EUR aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,-5.181687
 2022-02-28,Yahoo Finance via yfinance,EURBRL=X,euro_real,cambio,cambio,BRL_por_EUR,5.814,Taxa de câmbio R$/EUR aproximada pelo Yahoo Finance.,1d,mensal,ultimo,Close,-2.746643
@@ -426,6 +365,67 @@
 2026-10-31,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,447.75,Contrato futuro de milho.,1d,mensal,ultimo,Close,-10.584124
 2026-11-30,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,440.5,Contrato futuro de milho.,1d,mensal,ultimo,Close,-1.619207
 2026-12-31,Yahoo Finance via yfinance,ZC=F,milho,commodities,futuro,USD,443.25,Contrato futuro de milho.,1d,mensal,ultimo,Close,0.624291
+2021-12-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,15644.969727,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,
+2022-01-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,14239.879883,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-8.981097
+2022-02-28,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,13751.400391,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-3.430362
+2022-03-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,14220.519531,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,3.411428
+2022-04-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,12334.639648,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-13.261681
+2022-05-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,12081.389648,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-2.053161
+2022-06-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,11028.740234,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-8.712983
+2022-07-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,12390.69043,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,12.3491
+2022-08-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,11816.200195,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-4.636467
+2022-09-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,10575.620117,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-10.498976
+2022-10-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,10988.150391,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,3.900767
+2022-11-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,11468.0,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,4.366973
+2022-12-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,10466.480469,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-8.733166
+2023-01-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,11584.549805,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,10.682381
+2023-02-28,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,11455.540039,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-1.113636
+2023-03-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,12221.910156,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,6.689952
+2023-04-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,12226.580078,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,0.038209
+2023-05-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,12935.290039,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,5.796469
+2023-06-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,13787.919922,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,6.591502
+2023-07-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,14346.019531,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,4.047743
+2023-08-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,14034.969727,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-2.168196
+2023-09-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,13219.320312,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-5.811551
+2023-10-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,12851.240234,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-2.78441
+2023-11-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,14226.219727,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,10.699197
+2023-12-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,15011.349609,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,5.518893
+2024-01-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,15164.009766,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,1.016965
+2024-02-29,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,16091.919922,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,6.119161
+2024-03-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,16379.459961,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,1.78686
+2024-04-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,15657.820312,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-4.40576
+2024-05-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,16735.019531,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,6.879624
+2024-06-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,17732.599609,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,5.961033
+2024-07-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,17599.400391,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-0.751154
+2024-08-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,17713.619141,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,0.648992
+2024-09-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,18189.169922,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,2.684662
+2024-10-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,18095.150391,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-0.516898
+2024-11-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,19218.169922,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,6.206191
+2024-12-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,19310.789062,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,0.481935
+2025-01-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,19627.439453,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,1.639759
+2025-02-28,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,18847.279297,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-3.974844
+2025-03-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,17299.289062,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-8.213335
+2025-04-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,17446.339844,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,0.850039
+2025-05-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,19113.769531,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,9.557476
+2025-06-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,20369.730469,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,6.570975
+2025-07-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,21122.449219,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,3.695281
+2025-08-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,21455.550781,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,1.577003
+2025-09-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,22660.009766,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,5.613741
+2025-10-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,23724.960938,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,4.699694
+2025-11-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,23365.689453,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-1.514319
+2025-12-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,23241.990234,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-0.529405
+2026-01-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,23461.820312,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,0.945832
+2026-02-28,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,22668.210938,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-3.382557
+2026-03-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,21590.630859,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-4.753706
+2026-04-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,24892.310547,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,15.292187
+2026-05-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,26972.619141,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,8.357234
+2026-06-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,26213.720703,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-2.813588
+2026-07-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,25373.849609,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-3.203937
+2026-08-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,26370.890625,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,3.929404
+2026-09-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,26861.060547,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,1.858754
+2026-10-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,25437.0,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-5.30158
+2026-11-30,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,24479.210938,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-3.765338
+2026-12-31,Yahoo Finance via yfinance,^IXIC,nasdaq,bolsa_internacional,indice,USD,24291.099609,Índice Nasdaq Composite.,1d,mensal,ultimo,Close,-0.768453
 2021-12-31,Yahoo Finance via yfinance,GC=F,ouro,commodities,futuro,USD,1828.599976,Contrato futuro de ouro.,1d,mensal,ultimo,Close,
 2022-01-31,Yahoo Finance via yfinance,GC=F,ouro,commodities,futuro,USD,1795.0,Contrato futuro de ouro.,1d,mensal,ultimo,Close,-1.83747
 2022-02-28,Yahoo Finance via yfinance,GC=F,ouro,commodities,futuro,USD,1900.699951,Contrato futuro de ouro.,1d,mensal,ultimo,Close,5.888577
@@ -791,4 +791,4 @@
 2026-09-30,Yahoo Finance via yfinance,^GSPC,sp500,bolsa_internacional,indice,USD,7651.540039,Índice S&P 500.,1d,mensal,ultimo,Close,-0.450162
 2026-10-31,Yahoo Finance via yfinance,^GSPC,sp500,bolsa_internacional,indice,USD,7580.069824,Índice S&P 500.,1d,mensal,ultimo,Close,-0.934063
 2026-11-30,Yahoo Finance via yfinance,^GSPC,sp500,bolsa_internacional,indice,USD,7344.72998,Índice S&P 500.,1d,mensal,ultimo,Close,-3.104719
-2026-12-31,Yahoo Finance via yfinance,^GSPC,sp500,bolsa_internacional,indice,USD,7225.72998,Índice S&P 500.,1d,mensal,ultimo,Close,-1.620209
+2026-12-31,Yahoo Finance via yfinance,^GSPC,sp500,bolsa_internacional,indice,USD,7220.919922,Índice S&P 500.,1d,mensal,ultimo,Close,-1.685699

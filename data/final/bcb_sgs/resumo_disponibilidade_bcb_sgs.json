@@ -1,5 +1,21 @@
 [
     {
+        "variavel":"selic_meta",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":9.25,
+        "valor_final":13.75
+    },
+    {
+        "variavel":"selic_over",
+        "primeira_data":"2021-12-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":61,
+        "valor_inicial":0.034749,
+        "valor_final":0.050788
+    },
+    {
         "variavel":"cdi",
         "primeira_data":"2021-12-31T00:00:00.000",
         "ultima_data":"2026-12-31T00:00:00.000",
@@ -214,6 +230,22 @@
         "observacoes":49,
         "valor_inicial":5.974439,
         "valor_final":4.888681
+    },
+    {
+        "variavel":"dif_selic_meta",
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":60,
+        "valor_inicial":0.0,
+        "valor_final":0.0
+    },
+    {
+        "variavel":"dif_selic_over",
+        "primeira_data":"2022-01-31T00:00:00.000",
+        "ultima_data":"2026-12-31T00:00:00.000",
+        "observacoes":60,
+        "valor_inicial":0.0,
+        "valor_final":0.0
     },
     {
         "variavel":"dif_cdi",

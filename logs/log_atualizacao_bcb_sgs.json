@@ -1,6 +1,6 @@
 {
     "fonte": "Banco Central do Brasil - SGS/BCData",
-    "data_execucao": "2026-12-31 17:39:56",
+    "data_execucao": "2026-12-31 17:44:29",
     "anos_historico": 5,
     "frequencia_final": "mensal",
     "series_solicitadas": {
@@ -24,16 +24,15 @@
         "reservas_internacionais": 3546
     },
     "status": "concluido",
-    "erros": [
-        "Erro na série selic_meta | SGS 432: HTTPSConnectionPool(host='api.bcb.gov.br', port=443): Read timed out. (read timeout=30)",
-        "Erro na série selic_over | SGS 11: HTTPSConnectionPool(host='api.bcb.gov.br', port=443): Read timed out. (read timeout=30)"
-    ],
+    "erros": [],
     "linhas_base_larga": 61,
-    "linhas_base_longa": 962,
+    "linhas_base_longa": 1084,
     "data_inicial_base": "2021-12-31 00:00:00",
     "data_final_base": "2026-12-31 00:00:00",
     "colunas_base_larga": [
         "data",
+        "selic_meta",
+        "selic_over",
         "cdi",
         "ipca",
         "igp_m",
@@ -61,6 +60,8 @@
         "ipca_acum_12m",
         "igp_m_acum_12m",
         "inpc_acum_12m",
+        "dif_selic_meta",
+        "dif_selic_over",
         "dif_cdi",
         "dif_inadimplencia_total",
         "dif_inadimplencia_pj",
