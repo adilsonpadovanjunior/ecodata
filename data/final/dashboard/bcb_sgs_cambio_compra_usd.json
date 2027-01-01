@@ -7,10 +7,10 @@
         "fonte": "bcb_sgs",
         "grupo": "cambio",
         "frequencia": "mensal",
-        "primeira_data": "2021-12-31",
+        "primeira_data": "2022-01-31",
         "ultima_data": "2026-12-31",
-        "observacoes": 61,
-        "data_geracao": "2026-12-31 17:45:09",
+        "observacoes": 60,
+        "data_geracao": "2027-01-01 17:53:44",
         "arquivo_origem": "data/final/series/bcb_sgs_cambio_compra_usd.csv",
         "unidade": null,
         "descricao": null,
@@ -33,16 +33,16 @@
         "desvio_media_movel_3_pct": 2.296606,
         "desvio_media_movel_12_pct": 8.286885,
         "volatilidade_12_meses": 2.938088,
-        "media_historica": 5.28583,
-        "mediana_historica": 5.2188,
-        "desvio_padrao_historico": 0.325762,
+        "media_historica": 5.280928,
+        "mediana_historica": 5.21795,
+        "desvio_padrao_historico": 0.326235,
         "minimo_historico": 4.7283,
         "data_minimo_historico": "2022-05-31",
         "maximo_historico": 6.1917,
         "data_maximo_historico": "2024-12-31",
         "minimo_ultimos_12_meses": 4.988,
         "maximo_ultimos_12_meses": 5.6762,
-        "percentil_historico": 88.52459,
+        "percentil_historico": 88.333333,
         "sequencia_atual": {
             "direcao": "alta",
             "periodos": 3
@@ -53,8 +53,8 @@
     },
     "serie": [
         {
-            "data": "2021-12-31",
-            "valor": 5.5799,
+            "data": "2022-01-31",
+            "valor": 5.3568,
             "variacao_absoluta_1_mes": null,
             "variacao_absoluta_3_meses": null,
             "variacao_absoluta_12_meses": null,
@@ -68,28 +68,8 @@
             "desvio_media_movel_3_pct": null,
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
-            "minimo_movel_12_meses": 5.5799,
-            "maximo_movel_12_meses": 5.5799,
-            "aceleracao_variacao_mensal": null
-        },
-        {
-            "data": "2022-01-31",
-            "valor": 5.3568,
-            "variacao_absoluta_1_mes": -0.2231,
-            "variacao_absoluta_3_meses": null,
-            "variacao_absoluta_12_meses": null,
-            "variacao_1_mes_pct": -3.99828,
-            "variacao_3_meses_pct": null,
-            "variacao_6_meses_pct": null,
-            "variacao_12_meses_pct": null,
-            "media_movel_3": null,
-            "media_movel_6": null,
-            "media_movel_12": null,
-            "desvio_media_movel_3_pct": null,
-            "desvio_media_movel_12_pct": null,
-            "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 5.3568,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.3568,
             "aceleracao_variacao_mensal": null
         },
         {
@@ -102,24 +82,24 @@
             "variacao_3_meses_pct": null,
             "variacao_6_meses_pct": null,
             "variacao_12_meses_pct": null,
-            "media_movel_3": 5.3585,
+            "media_movel_3": null,
             "media_movel_6": null,
             "media_movel_12": null,
-            "desvio_media_movel_3_pct": -4.100028,
+            "desvio_media_movel_3_pct": null,
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 5.1388,
-            "maximo_movel_12_meses": 5.5799,
-            "aceleracao_variacao_mensal": -0.071314
+            "maximo_movel_12_meses": 5.3568,
+            "aceleracao_variacao_mensal": null
         },
         {
             "data": "2022-03-31",
             "valor": 4.7372,
             "variacao_absoluta_1_mes": -0.4016,
-            "variacao_absoluta_3_meses": -0.8427,
+            "variacao_absoluta_3_meses": null,
             "variacao_absoluta_12_meses": null,
             "variacao_1_mes_pct": -7.815054,
-            "variacao_3_meses_pct": -15.102421,
+            "variacao_3_meses_pct": null,
             "variacao_6_meses_pct": null,
             "variacao_12_meses_pct": null,
             "media_movel_3": 5.0776,
@@ -129,7 +109,7 @@
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7372,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.3568,
             "aceleracao_variacao_mensal": -3.74546
         },
         {
@@ -149,7 +129,7 @@
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7372,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.3568,
             "aceleracao_variacao_mensal": 11.642209
         },
         {
@@ -163,13 +143,13 @@
             "variacao_6_meses_pct": null,
             "variacao_12_meses_pct": null,
             "media_movel_3": 4.794667,
-            "media_movel_6": 5.076583,
+            "media_movel_6": null,
             "media_movel_12": null,
             "desvio_media_movel_3_pct": -1.384177,
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7283,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.3568,
             "aceleracao_variacao_mensal": -7.694188
         },
         {
@@ -180,7 +160,7 @@
             "variacao_absoluta_12_meses": null,
             "variacao_1_mes_pct": 10.767083,
             "variacao_3_meses_pct": 10.55898,
-            "variacao_6_meses_pct": -6.138103,
+            "variacao_6_meses_pct": null,
             "variacao_12_meses_pct": null,
             "media_movel_3": 4.9614,
             "media_movel_6": 5.0195,
@@ -189,7 +169,7 @@
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7283,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.3568,
             "aceleracao_variacao_mensal": 14.634116
         },
         {
@@ -209,7 +189,7 @@
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7283,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.3568,
             "aceleracao_variacao_mensal": -11.714118
         },
         {
@@ -229,7 +209,7 @@
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7283,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.3568,
             "aceleracao_variacao_mensal": 0.76584
         },
         {
@@ -249,7 +229,7 @@
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7283,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.406,
             "aceleracao_variacao_mensal": 4.576374
         },
         {
@@ -269,7 +249,7 @@
             "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7283,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.406,
             "aceleracao_variacao_mensal": -7.162476
         },
         {
@@ -284,12 +264,12 @@
             "variacao_12_meses_pct": null,
             "media_movel_3": 5.318633,
             "media_movel_6": 5.259917,
-            "media_movel_12": 5.16825,
+            "media_movel_12": null,
             "desvio_media_movel_3_pct": -0.472552,
-            "desvio_media_movel_12_pct": 2.423451,
+            "desvio_media_movel_12_pct": null,
             "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7283,
-            "maximo_movel_12_meses": 5.5799,
+            "maximo_movel_12_meses": 5.406,
             "aceleracao_variacao_mensal": 3.473102
         },
         {
@@ -297,17 +277,17 @@
             "valor": 5.2171,
             "variacao_absoluta_1_mes": -0.0764,
             "variacao_absoluta_3_meses": -0.1889,
-            "variacao_absoluta_12_meses": -0.3628,
+            "variacao_absoluta_12_meses": null,
             "variacao_1_mes_pct": -1.443279,
             "variacao_3_meses_pct": -3.494266,
             "variacao_6_meses_pct": -0.387597,
-            "variacao_12_meses_pct": -6.501909,
+            "variacao_12_meses_pct": null,
             "media_movel_3": 5.255667,
             "media_movel_6": 5.256533,
             "media_movel_12": 5.138017,
             "desvio_media_movel_3_pct": -0.733811,
             "desvio_media_movel_12_pct": 1.53918,
-            "volatilidade_12_meses": 4.928731,
+            "volatilidade_12_meses": null,
             "minimo_movel_12_meses": 4.7283,
             "maximo_movel_12_meses": 5.406,
             "aceleracao_variacao_mensal": -2.149086

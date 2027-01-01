@@ -1,6 +1,6 @@
 {
     "fonte": "Yahoo Finance via yfinance",
-    "data_execucao": "2026-12-31 17:44:27",
+    "data_execucao": "2027-01-01 17:53:02",
     "periodo": "5y",
     "intervalo_original": "1d",
     "frequencia_final": "mensal",
@@ -23,10 +23,10 @@
     ],
     "status": "concluido",
     "erros": [],
-    "linhas_base_larga": 61,
-    "linhas_base_longa": 793,
+    "linhas_base_larga": 62,
+    "linhas_base_longa": 845,
     "data_inicial_base": "2021-12-31 00:00:00",
-    "data_final_base": "2026-12-31 00:00:00",
+    "data_final_base": "2027-01-31 00:00:00",
     "variaveis_base_mensal": [
         "ibovespa",
         "bova11",

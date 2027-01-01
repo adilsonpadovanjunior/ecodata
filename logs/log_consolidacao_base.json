@@ -1,5 +1,5 @@
 {
-    "data_execucao": "2026-12-31 17:45:07",
+    "data_execucao": "2027-01-01 17:53:43",
     "status": "concluido",
     "fontes_solicitadas": [
         {
@@ -40,7 +40,7 @@
     ],
     "fontes_ausentes": [],
     "erros": [],
-    "linhas_base_consolidada": 84,
+    "linhas_base_consolidada": 85,
     "colunas_base_consolidada": [
         "data",
         "yahoo_ibovespa",
@@ -158,5 +158,5 @@
         "comexstat_soja_exceto_semeadura_imp_kg"
     ],
     "data_inicial_base": "2020-01-31 00:00:00",
-    "data_final_base": "2026-12-31 00:00:00"
+    "data_final_base": "2027-01-31 00:00:00"
 }
